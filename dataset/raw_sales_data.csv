@@ -1,0 +1,1223 @@
+Order ID,Order Date,Product Name,Category,Quantity,Unit Price,Total Sales,City
+ORD-20250232,2025-02-15,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Pune
+ORD-20250423,2025-08-26,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Bengaluru
+ORD-20250044,2025-10-26,Mechanical Gaming Keyboard,Electronics,4.0,3134.05,12536.2,Mumbai
+ORD-20251008,2025-04-12,Ergonomic Wireless Mouse,Electronics,4.0,1363.95,5455.8,Pune
+ORD-20250553,2025-09-23,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,Bengaluru
+ORD-20250907,2025-10-20,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,New Delhi
+ORD-20250859,2025-02-08,Wireless Noise-Cancelling Headphones,Electronics,2.0,4274.05,8548.1,Pune
+ORD-20250359,2025-10-07,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Kolkata
+ORD-20250995,2025-09-25,USB-C Multiport Hub,Electronics,4.0,1804.05,,New Delhi
+ORD-20250913,2025-12-31,USB-C Multiport Hub,Electronics,3.0,1899.0,5697.0,Bengaluru
+ORD-20250102,2025-11-08,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Bengaluru
+ORD-20251014,2025-08-31,Portable SSD 1TB,Electronics,1.0,7499.0,0.0,New Delhi
+ORD-20251079,2025-08-14,HEPA Air Purifier Compact,Home Appliances,1.0,6999.0,6999.0,New Delhi
+ORD-20250448,2025-11-15,Portable SSD 1TB,Electronics,1.0,7124.05,7124.05,New Delhi
+ORD-20250542,2025-07-16,Ergonomic Wireless Mouse,Electronics,,1363.95,1363.95,Hyderabad
+ORD-20250599,2025-10-29,USB-C Multiport Hub,Electronics,2.0,1993.95,3987.9,New Delhi
+ORD-20250546,2025-10-27,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Chennai
+ORD-20250917,2025-10-21,Ergonomic Mesh Office Chair,Office & Workspace,2.0,9499.0,18998.0,Hyderabad
+ORD-20250363,2025-04-10,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Chennai
+ORD-20250559,2025-11-22,Magnetic Phone Stand,Mobile & Accessories,5.0,759.05,3795.25,
+ORD-20250383,2025-01-17,Extended Desk Mat XL,Office & Workspace,2.0,664.05,1328.1,Bengaluru
+ORD-20250462,2025-05-25,Bluetooth Portable Speaker,Electronics,2.0,2799.0,5598.0,Chennai
+ORD-20250298,2025-01-19,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,2098.95,8395.8,New Delhi
+ORD-20250534,2025-11-12,Wireless Noise-Cancelling Headphones,Electronics,2.0,4723.95,9447.9,New Delhi
+ORD-20250610,2025-12-06,Smart Fitness Watch,Mobile & Accessories,,3999.0,11997.0,Mumbai
+ORD-20250696,2025-07-26,Extended Desk Mat XL,Office & Workspace,5.0,733.95,3669.75,New Delhi
+ORD-20250772,2025-04-12,Bluetooth Portable Speaker,Electronics,2.0,2938.95,5877.9,Bengaluru
+ORD-20250702,2025-08-24,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1499.0,4497.0,Mumbai
+ORD-20250680,2025-12-27,Mechanical Gaming Keyboard,Electronics,2.0,3134.05,6268.1,Hyderabad
+ORD-20250334,2025-11-08,Ergonomic Wireless Mouse,Electronics,1.0,1363.95,1363.95,Chennai
+ORD-20250267,2025-10-05,65W GaN USB-C Charger,Mobile & Accessories,5.0,2199.0,10995.0,Ahmedabad
+ORD-20250171,2025-03-22,LED Desk Lamp with Dimmer,Office & Workspace,4.0,1329.05,5316.2,Bengaluru
+ORD-20251116,2025-03-04,True Wireless Earbuds,Mobile & Accessories,4.0,2623.95,10495.8,Pune
+ORD-20250717,2025-10-20,1080p HD Webcam,Electronics,3.0,2499.0,7497.0,Kolkata
+ORD-20250906,2025-08-02,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,New Delhi
+ORD-20250079,2025-09-04,65W GaN USB-C Charger,Mobile & Accessories,3.0,2089.05,6267.15,Bengaluru
+ORD-20251053,2025-09-10,Ergonomic Wireless Mouse,Electronics,4.0,1299.0,5196.0,Mumbai
+ORD-20250535,2025-09-18,1080p HD Webcam,Electronics,2.0,2499.0,4998.0,New Delhi
+ORD-20250077,2025-08-30,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1573.95,3147.9,Mumbai
+ORD-20250200,2025-07-09,Wireless Noise-Cancelling Headphones,Electronics,4.0,4499.0,17996.0,Mumbai
+ORD-20250045,2025-05-05,True Wireless Earbuds,Mobile & Accessories,5.0,2499.0,12495.0,Mumbai
+ORD-20250882,2025-09-17,1080p HD Webcam,Electronics,4.0,2623.95,10495.8,Bengaluru
+ORD-20251191,2025-06-08,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,New Delhi
+ORD-20250290,2025-08-12,65W GaN USB-C Charger,Mobile & Accessories,2.0,2308.95,4617.9,Bengaluru
+ORD-20250241,2025-08-24,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Bengaluru
+ORD-20250815,2025-06-13,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Bengaluru
+ORD-20250221,2025-01-02,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,Bengaluru
+ORD-20250245,2025-01-01,Extended Desk Mat XL,Office & Workspace,2.0,699.0,1398.0,Bengaluru
+ORD-20251177,2025-05-07,Adjustable Aluminum Laptop Stand,Office & Workspace,5.0,1499.0,7495.0,New Delhi
+ORD-20251115,2025-03-26,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1899.05,7596.2,Mumbai
+ORD-20251095,2025-09-20,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1139.05,1139.05,Hyderabad
+ORD-20250652,2025-11-03,USB-C Multiport Hub,Electronics,2.0,1804.05,3608.1,Bengaluru
+ORD-20250621,2025-12-07,Smart Wi-Fi LED Bulb Pack,Home Appliances,3.0,1139.05,3417.15,Hyderabad
+ORD-20250655,2025-12-10,Smart Fitness Watch,Mobile & Accessories,2.0,3999.0,7998.0,Hyderabad
+ORD-20250597,2025-09-25,Mechanical Gaming Keyboard,Electronics,2.0,3299.0,6598.0,Bengaluru
+ORD-20250431,2025-09-05,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1424.05,4272.15,Hyderabad
+ORD-20250110,2025-07-27,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,New Delhi
+ORD-20250945,2025-07-06,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Bengaluru
+ORD-20251136,2025-11-18,65W GaN USB-C Charger,Mobile & Accessories,3.0,2089.05,6267.15,Mumbai
+ORD-20250287,2025-12-26,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,  bengaluru 
+ORD-20250618,2025-05-29,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Kolkata
+ORD-20250536,2025-08-04,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1499.0,4497.0,Mumbai
+ORD-20250050,2025-11-23,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,New Delhi
+ORD-20250353,2025-05-26,Ergonomic Wireless Mouse,Electronics,1.0,1234.05,1234.05,Bengaluru
+ORD-20250619,2025-11-06,LED Desk Lamp with Dimmer,Office & Workspace,5.0,,7344.75,  new delhi 
+ORD-20250713,2025-10-19,Extended Desk Mat XL,Office & Workspace,1.0,699.0,699.0,Ahmedabad
+ORD-20250850,2025-04-14,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Pune
+ORD-20250671,2025-01-17,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,New Delhi
+ORD-20250935,2025-03-14,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Hyderabad
+ORD-20250430,2025-12-16,Electric Kettle 1.5L Steel,Home Appliances,3.0,1519.05,4557.15,Bengaluru
+ORD-20250848,2025-03-16,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,Hyderabad
+ORD-20250248,2025-02-12,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Bengaluru
+ORD-20250071,2025-09-06,65W GaN USB-C Charger,Mobile & Accessories,2.0,2089.05,4178.1,New Delhi
+ORD-20250436,2025-08-18,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Ahmedabad
+ORD-20250024,2025-11-01,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Hyderabad
+ORD-20250668,2025-06-11,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,New Delhi
+ORD-20250219,2025-04-19,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,New Delhi
+ORD-20250059,2025-11-04,Extended Desk Mat XL,Office & Workspace,1.0,664.05,,Chennai
+ORD-20250156,2025-11-16,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Chennai
+ORD-20250933,2025-10-26,Bluetooth Portable Speaker,Electronics,1.0,2938.95,2938.95,New Delhi
+ORD-20250332,2025-06-28,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Bengaluru
+ORD-20250082,2025-11-21,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Ahmedabad
+ORD-20250364,2025-08-02,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Hyderabad
+ORD-20251028,2025-08-17,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Chennai
+ORD-20250594,2025-08-11,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Bengaluru
+ORD-20250299,2025-01-25,Smart Fitness Watch,Mobile & Accessories,2.0,4198.95,8397.9,New Delhi
+ORD-20251042,2025-01-31,Extended Desk Mat XL,Office & Workspace,1.0,664.05,664.05,Bengaluru
+ORD-20251157,2025-12-27,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,2098.95,8395.8,Mumbai
+ORD-20250839,2025-02-12,65W GaN USB-C Charger,Mobile & Accessories,4.0,2199.0,8796.0,Mumbai
+ORD-20250199,2025-09-02,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Kolkata
+ORD-20250586,2025-09-08,65W GaN USB-C Charger,Mobile & Accessories,2.0,2199.0,4398.0,Hyderabad
+ORD-20250129,2025-10-13,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Hyderabad
+ORD-20250052,2025-10-27,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,Hyderabad
+ORD-20250440,2025-11-01,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Hyderabad
+ORD-20250124,2025-10-31,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250209,2025-02-10,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Bengaluru
+ORD-20250472,2025-11-27,Fast Charging Power Bank 20000mAh,Mobile & Accessories,5.0,1999.0,9995.0,Bengaluru
+ORD-20250554,2025-12-16,True Wireless Earbuds,Mobile & Accessories,4.0,2499.0,9996.0,Ahmedabad
+ORD-20250276,2025-02-17,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,New Delhi
+ORD-20250980,2025-07-02,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1999.0,7996.0,Pune
+ORD-20250860,2025-06-07,65W GaN USB-C Charger,Mobile & Accessories,2.0,2199.0,4398.0,Hyderabad
+ORD-20250055,2025-01-07,Wireless Noise-Cancelling Headphones,Electronics,2.0,4274.05,8548.1,Hyderabad
+ORD-20250108,2025-04-23,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Chennai
+ORD-20251043,27/07/2025,HEPA Air Purifier Compact,Home Appliances,3.0,6999.0,20997.0,Mumbai
+ORD-20250114,2025-09-24,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,  new delhi 
+ORD-20250057,2025-01-16,27-Inch IPS Full HD Monitor,Electronics,1.0,14249.05,14249.05,New Delhi
+ORD-20250087,2025-12-04,True Wireless Earbuds,Mobile & Accessories,,2499.0,9996.0,Bengaluru
+ORD-20251111,2025-05-31,Portable SSD 1TB,Electronics,1.0,7124.05,7124.05,Hyderabad
+ORD-20250050,2025-11-23,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,New Delhi
+ORD-20250747,2025-12-07,65W GaN USB-C Charger,Mobile & Accessories,2.0,2308.95,4617.9,Bengaluru
+ORD-20250440,2025-11-01,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Hyderabad
+ORD-20250679,2025-03-13,HEPA Air Purifier Compact,Home Appliances,,6999.0,6999.0,Pune
+ORD-20250856,2025-01-16,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Hyderabad
+ORD-20251059,2025-05-20,LED Desk Lamp with Dimmer,Office & Workspace,3.0,1399.0,4197.0,Pune
+ORD-20251044,2025-07-08,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Bengaluru
+ORD-20250310,2025-06-22,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Mumbai
+ORD-20251145,2025-10-11,Wireless Noise-Cancelling Headphones,Electronics,3.0,4274.05,12822.15,Pune
+ORD-20250562,2025-04-20,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Bengaluru
+ORD-20250868,2025-02-08,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Pune
+ORD-20250234,2025-11-09,65W GaN USB-C Charger,Mobile & Accessories,3.0,2308.95,6926.85,Bengaluru
+ORD-20250858,2025-03-29,Ergonomic Wireless Mouse,Electronics,5.0,1363.95,6819.75,Hyderabad
+ORD-20250711,2025-11-20,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Mumbai
+ORD-20251056,2025-10-29,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Pune
+ORD-20250651,2025-12-16,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Bengaluru
+ORD-20250421,2025-10-11,Adjustable Aluminum Laptop Stand,Office & Workspace,5.0,1424.05,7120.25,Hyderabad
+ORD-20250631,2025-01-06,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250416,2025-08-29,Ergonomic Wireless Mouse,Electronics,1.0,1363.95,1363.95,Bengaluru
+ORD-20250951,08/04/2025,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Kolkata
+ORD-20251049,31/03/2025,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,New Delhi
+ORD-20250712,2025-11-29,Extended Desk Mat XL,Office & Workspace,2.0,699.0,1398.0,New Delhi
+ORD-20250965,2025-10-14,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Mumbai
+ORD-20250853,2025-12-23,USB-C Multiport Hub,Electronics,3.0,1993.95,5981.85,Hyderabad
+ORD-20250817,2025-06-11,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,  new delhi 
+ORD-20251078,2025-10-21,Ergonomic Wireless Mouse,Electronics,2.0,1234.05,2468.1,Kolkata
+ORD-20250603,2025-05-10,Adjustable Aluminum Laptop Stand,Office & Workspace,,1573.95,4721.85,Mumbai
+ORD-20250760,2025-09-17,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1499.0,2998.0,Mumbai
+ORD-20250856,2025-01-16,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Hyderabad
+ORD-20250278,2025-01-07,USB-C Multiport Hub,Electronics,4.0,1899.0,7596.0,Bengaluru
+ORD-20250426,2025-06-30,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250498,2025-06-26,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Hyderabad
+ORD-20250645,2025-05-17,Magnetic Phone Stand,Mobile & Accessories,3.0,838.95,2516.85,Bengaluru
+ORD-20250901,2025-01-21,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20250391,2025-12-16,Adjustable Aluminum Laptop Stand,Office & Workspace,5.0,1424.05,7120.25,Kolkata
+ORD-20250412,2025-07-05,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,2098.95,2098.95,Bengaluru
+ORD-20250694,2025-11-03,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Ahmedabad
+ORD-20250946,2025-05-23,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Mumbai
+ORD-20250827,2025-10-25,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,New Delhi
+ORD-20250740,2025-07-09,Wireless Noise-Cancelling Headphones,Electronics,,4499.0,4499.0,New Delhi
+ORD-20250175,2025-10-15,HEPA Air Purifier Compact,Home Appliances,1.0,6649.05,6649.05,Hyderabad
+ORD-20250378,2025-05-17,Ergonomic Wireless Mouse,Electronics,4.0,1234.05,4936.2,New Delhi
+ORD-20250972,2025-12-17,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Mumbai
+ORD-20250885,2025-05-20,Smart Fitness Watch,Mobile & Accessories,1.0,3799.05,3799.05,Hyderabad
+ORD-20250148,2025-10-14,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Mumbai
+ORD-20250260,2025-06-16,Ergonomic Wireless Mouse,Electronics,3.0,1234.05,3702.15,Mumbai
+ORD-20250950,2025-01-17,Smart Fitness Watch,Mobile & Accessories,3.0,3999.0,11997.0,
+ORD-20250622,2025-10-18,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Kolkata
+ORD-20250291,2025-11-26,LED Desk Lamp with Dimmer,Office & Workspace,5.0,1399.0,6995.0,Mumbai
+ORD-20250377,2025-08-18,1080p HD Webcam,Electronics,3.0,2499.0,7497.0,Mumbai
+ORD-20250984,2025-11-12,True Wireless Earbuds,Mobile & Accessories,4.0,2499.0,9996.0,Mumbai
+ORD-20250271,,USB-C Multiport Hub,Electronics,1.0,1993.95,1993.95,Chennai
+ORD-20251048,2025-09-22,Mechanical Gaming Keyboard,Electronics,1.0,3134.05,3134.05,New Delhi
+ORD-20250266,2025-11-30,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Bengaluru
+ORD-20250678,2025-10-30,Smart Wi-Fi LED Bulb Pack,Home Appliances,2.0,1199.0,,Mumbai
+ORD-20250989,2025-11-12,Smart Fitness Watch,Mobile & Accessories,4.0,3799.05,15196.2,New Delhi
+ORD-20250824,2025-05-27,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,New Delhi
+ORD-20250169,2025-01-02,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Bengaluru
+ORD-20250324,2025-04-21,65W GaN USB-C Charger,Mobile & Accessories,5.0,2089.05,10445.25,Bengaluru
+ORD-20250136,2025-06-15,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,2098.95,2098.95,Mumbai
+ORD-20250723,2025-09-12,Smart Fitness Watch,Mobile & Accessories,3.0,3999.0,11997.0,Hyderabad
+ORD-20250718,2025-11-30,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1999.0,5997.0,Mumbai
+ORD-20250729,2025-05-23,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1424.05,1424.05,Bengaluru
+ORD-20250429,2025-11-06,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1499.0,4497.0,Mumbai
+ORD-20250159,16/04/2025,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Bengaluru
+ORD-20250141,2025-04-09,Ergonomic Wireless Mouse,Electronics,4.0,1299.0,5196.0,Mumbai
+ORD-20250905,2025-02-16,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,Pune
+ORD-20251081,2025-10-09,1080p HD Webcam,Electronics,1.0,2499.0,2499.0,New Delhi
+ORD-20250366,2025-02-12,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1999.0,7996.0,New Delhi
+ORD-20250650,2025-08-10,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,New Delhi
+ORD-20250520,2025-12-16,1080p HD Webcam,Electronics,5.0,2374.05,11870.25,Kolkata
+ORD-20251107,2025-05-15,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,2098.95,2098.95,Chennai
+ORD-20250794,2025-02-12,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Bengaluru
+ORD-20250487,2025-11-27,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Hyderabad
+ORD-20250753,2025-12-15,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Bengaluru
+ORD-20250193,2025-08-26,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Kolkata
+ORD-20250439,2025-02-10,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Hyderabad
+ORD-20250197,2025-12-05,Magnetic Phone Stand,Mobile & Accessories,2.0,838.95,1677.9,Bengaluru
+ORD-20250539,2025-12-13,LED Desk Lamp with Dimmer,Office & Workspace,5.0,1399.0,6995.0,
+ORD-20250185,2025-02-23,Smart Fitness Watch,Mobile & Accessories,1.0,4198.95,4198.95,Bengaluru
+ORD-20251034,2025-10-16,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Mumbai
+ORD-20250211,2025-09-06,USB-C Multiport Hub,Electronics,1.0,1804.05,1804.05,Mumbai
+ORD-20250164,2025-11-03,65W GaN USB-C Charger,Mobile & Accessories,2.0,2308.95,4617.9,Mumbai
+ORD-20250425,2025-05-26,USB-C Multiport Hub,Electronics,1.0,1804.05,1804.05,Mumbai
+ORD-20250967,2025-09-03,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Mumbai
+ORD-20250157,2025-04-08,Bluetooth Portable Speaker,Electronics,2.0,2938.95,5877.9,Ahmedabad
+ORD-20250241,2025-08-24,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Bengaluru
+ORD-20250356,2025-08-30,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,New Delhi
+ORD-20250381,2025-08-25,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9024.05,9024.05,Hyderabad
+ORD-20250244,2025-08-06,65W GaN USB-C Charger,Mobile & Accessories,3.0,2199.0,6597.0,Bengaluru
+ORD-20250775,2025-06-26,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Ahmedabad
+ORD-20250971,2025-04-12,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Bengaluru
+ORD-20250635,2025-12-21,True Wireless Earbuds,Mobile & Accessories,5.0,2499.0,12495.0,Hyderabad
+ORD-20250297,2025-07-31,Smart Fitness Watch,Mobile & Accessories,1.0,3799.05,3799.05,Hyderabad
+ORD-20250322,2025-05-11,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,New Delhi
+ORD-20250210,2025-05-25,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1424.05,5696.2,Mumbai
+ORD-20250544,2025-04-10,Electric Kettle 1.5L Steel,Home Appliances,1.0,1599.0,1599.0,New Delhi
+ORD-20250406,2025-06-23,1080p HD Webcam,Electronics,2.0,2623.95,5247.9,Hyderabad
+ORD-20251099,2025-05-29,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Chennai
+ORD-20250728,2025-01-18,Ergonomic Wireless Mouse,Electronics,3.0,1363.95,4091.85,New Delhi
+ORD-20250974,2025-02-17,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Hyderabad
+ORD-20251169,2025-06-29,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,New Delhi
+ORD-20250293,2025-10-04,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Hyderabad
+ORD-20250412,2025-07-05,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,2098.95,2098.95,Bengaluru
+ORD-20250993,2025-03-22,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,
+ORD-20250790,2025-11-10,Mechanical Gaming Keyboard,Electronics,3.0,3299.0,9897.0,Mumbai
+ORD-20250954,17/05/2025,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Hyderabad
+ORD-20250529,2025-10-26,65W GaN USB-C Charger,Mobile & Accessories,4.0,2199.0,8796.0,Mumbai
+ORD-20250097,2025-06-26,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Bengaluru
+ORD-20250468,2025-10-07,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,Bengaluru
+ORD-20250850,2025-04-14,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Pune
+ORD-20250179,2025-05-01,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Pune
+ORD-20250032,2025-09-04,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Pune
+ORD-20250307,2025-05-12,65W GaN USB-C Charger,Mobile & Accessories,3.0,2089.05,6267.15,Bengaluru
+ORD-20250888,2025-08-25,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Mumbai
+ORD-20250351,2025-09-10,LED Desk Lamp with Dimmer,Office & Workspace,3.0,1399.0,4197.0,Mumbai
+ORD-20250962,2025-10-03,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,New Delhi
+ORD-20251101,2025-03-20,Mechanical Gaming Keyboard,Electronics,2.0,3299.0,6598.0,Chennai
+ORD-20251158,2025-10-26,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1573.95,4721.85,New Delhi
+ORD-20251186,2025-03-16,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,,6295.8,Bengaluru
+ORD-20250629,2025-05-19,Electric Kettle 1.5L Steel,Home Appliances,1.0,1519.05,1519.05,Chennai
+ORD-20250089,2025-11-14,Magnetic Phone Stand,Mobile & Accessories,1.0,759.05,759.05,Mumbai
+ORD-20250716,2025-06-05,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Bengaluru
+ORD-20250835,2025-12-07,Electric Kettle 1.5L Steel,Home Appliances,1.0,1599.0,1599.0,Pune
+ORD-20250368,2025-02-17,Bluetooth Portable Speaker,Electronics,2.0,2659.05,5318.1,Pune
+ORD-20250443,2025-12-24,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,Kolkata
+ORD-20251061,2025-08-03,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Bengaluru
+ORD-20250328,2025-06-20,Extended Desk Mat XL,Office & Workspace,1.0,699.0,0.0,Pune
+ORD-20250736,2025-11-12,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Bengaluru
+ORD-20250637,2025-12-24,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1999.0,1999.0,Bengaluru
+ORD-20250592,2025-05-22,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Kolkata
+ORD-20250494,2025-10-28,Smart Fitness Watch,Mobile & Accessories,2.0,4198.95,8397.9,Mumbai
+ORD-20250466,2025-12-11,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,
+ORD-20250866,2025-08-10,Magnetic Phone Stand,Mobile & Accessories,4.0,759.05,,Kolkata
+ORD-20250744,2025-11-12,Adjustable Aluminum Laptop Stand,Office & Workspace,5.0,1499.0,7495.0,New Delhi
+ORD-20250304,2025-05-18,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1139.05,1139.05,Bengaluru
+ORD-20250537,2025-11-18,Ergonomic Wireless Mouse,Electronics,2.0,1363.95,2727.9,Mumbai
+ORD-20250011,2025-04-25,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1424.05,4272.15,Hyderabad
+ORD-20250514,2025-06-15,Mechanical Gaming Keyboard,Electronics,2.0,3134.05,6268.1,Ahmedabad
+ORD-20250424,2025-12-19,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Mumbai
+ORD-20250943,2025-11-14,Smart Fitness Watch,Mobile & Accessories,3.0,3999.0,11997.0,New Delhi
+ORD-20250060,2025-11-08,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1573.95,4721.85,Hyderabad
+ORD-20250414,2025-12-23,HEPA Air Purifier Compact,Home Appliances,1.0,6999.0,6999.0,  new delhi 
+ORD-20250064,2025-05-14,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Kolkata
+ORD-20250583,28/10/2025,65W GaN USB-C Charger,Mobile & Accessories,3.0,2089.05,6267.15,New Delhi
+ORD-20250921,2025-09-11,Electric Kettle 1.5L Steel,Home Appliances,3.0,1678.95,5036.85,Hyderabad
+ORD-20250725,2025-09-08,Bluetooth Portable Speaker,Electronics,3.0,2799.0,8397.0,Hyderabad
+ORD-20250765,2025-10-13,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Pune
+ORD-20251054,2025-01-23,LED Desk Lamp with Dimmer,Office & Workspace,4.0,1399.0,5596.0,New Delhi
+ORD-20250309,2025-11-09,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20250329,2025-10-31,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Bengaluru
+ORD-20250452,2025-08-04,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1573.95,1573.95,New Delhi
+ORD-20250311,2025-03-01,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Mumbai
+ORD-20250295,2025-12-24,Mechanical Gaming Keyboard,Electronics,1.0,3134.05,3134.05,New Delhi
+ORD-20250667,2025-12-15,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Mumbai
+ORD-20250411,2025-12-06,Bluetooth Portable Speaker,Electronics,3.0,2659.05,7977.15,Mumbai
+ORD-20250084,2025-04-14,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1424.05,1424.05,Kolkata
+ORD-20250130,14/11/2025,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1899.05,5697.15,  bengaluru 
+ORD-20250644,2025-10-08,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Mumbai
+ORD-20250343,2025-10-19,HEPA Air Purifier Compact,Home Appliances,3.0,6999.0,20997.0,Mumbai
+ORD-20250932,2025-11-13,Mechanical Gaming Keyboard,Electronics,2.0,3463.95,6927.9,Bengaluru
+ORD-20250528,2025-07-08,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Bengaluru
+ORD-20250261,2025-04-24,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Chennai
+ORD-20250552,2025-11-28,True Wireless Earbuds,Mobile & Accessories,3.0,2623.95,7871.85,New Delhi
+ORD-20250677,2025-05-05,Extended Desk Mat XL,Office & Workspace,2.0,733.95,1467.9,  bengaluru 
+ORD-20250910,2025-05-22,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Mumbai
+ORD-20250722,2025-01-16,27-Inch IPS Full HD Monitor,Electronics,1.0,14249.05,14249.05,Mumbai
+ORD-20250139,2025-05-11,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,  kolkata 
+ORD-20250983,2025-02-07,1080p HD Webcam,Electronics,5.0,2499.0,12495.0,Mumbai
+ORD-20250142,2025-08-08,Adjustable Aluminum Laptop Stand,Office & Workspace,,1499.0,2998.0,New Delhi
+ORD-20250737,2025-10-01,Bluetooth Portable Speaker,Electronics,1.0,2659.05,2659.05,Bengaluru
+ORD-20250410,2025-01-12,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Mumbai
+ORD-20250966,2025-06-26,Bluetooth Portable Speaker,Electronics,2.0,2659.05,5318.1,Kolkata
+ORD-20250140,2025-08-31,Smart Fitness Watch,Mobile & Accessories,2.0,3999.0,,Mumbai
+ORD-20250382,2025-07-21,Wireless Noise-Cancelling Headphones,Electronics,3.0,4499.0,13497.0,Chennai
+ORD-20250869,2025-03-01,65W GaN USB-C Charger,Mobile & Accessories,1.0,2089.05,2089.05,Pune
+ORD-20250225,2025-09-14,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9024.05,9024.05,New Delhi
+ORD-20250632,2025-05-02,Wireless Noise-Cancelling Headphones,Electronics,3.0,4274.05,12822.15,Mumbai
+ORD-20250275,2025-02-15,1080p HD Webcam,Electronics,3.0,2623.95,7871.85,Ahmedabad
+ORD-20251153,2025-02-07,Magnetic Phone Stand,Mobile & Accessories,5.0,838.95,4194.75,New Delhi
+ORD-20250600,2025-07-26,Ergonomic Wireless Mouse,Electronics,5.0,1299.0,6495.0,Bengaluru
+ORD-20250595,2025-07-07,Mechanical Gaming Keyboard,Electronics,4.0,3299.0,13196.0,New Delhi
+ORD-20250890,2025-07-22,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Bengaluru
+ORD-20250591,2025-03-03,Mechanical Gaming Keyboard,Electronics,3.0,3299.0,9897.0,New Delhi
+ORD-20251004,2025-05-27,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,New Delhi
+ORD-20250812,2025-11-06,Smart Wi-Fi LED Bulb Pack,Home Appliances,2.0,1199.0,2398.0,Pune
+ORD-20250778,2025-01-18,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9973.95,9973.95,Mumbai
+ORD-20251172,2025-11-26,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Mumbai
+ORD-20250598,2025-04-15,65W GaN USB-C Charger,Mobile & Accessories,,2089.05,2089.05,Hyderabad
+ORD-20250797,2025-02-17,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Mumbai
+ORD-20250486,2025-10-04,True Wireless Earbuds,Mobile & Accessories,2.0,2374.05,4748.1,Pune
+ORD-20250739,2025-01-08,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Pune
+ORD-20250754,2025-10-26,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Hyderabad
+ORD-20250658,2025-09-01,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,New Delhi
+ORD-20251108,2025-10-15,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20250555,2025-03-10,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Pune
+ORD-20250040,2025-03-12,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,  mumbai 
+ORD-20250031,2025-11-01,Mechanical Gaming Keyboard,Electronics,2.0,3463.95,6927.9,Bengaluru
+ORD-20250243,2025-10-04,65W GaN USB-C Charger,Mobile & Accessories,2.0,2308.95,0.0,Mumbai
+ORD-20250465,2025-01-30,1080p HD Webcam,Electronics,1.0,2374.05,2374.05,Mumbai
+ORD-20250137,2025-02-10,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Hyderabad
+ORD-20251012,2025-05-02,65W GaN USB-C Charger,Mobile & Accessories,2.0,2199.0,4398.0,Bengaluru
+ORD-20250530,2025-11-11,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1499.0,4497.0,Chennai
+ORD-20250004,2025-04-03,Wireless Noise-Cancelling Headphones,Electronics,3.0,4499.0,13497.0,Hyderabad
+ORD-20250495,2025-07-26,True Wireless Earbuds,Mobile & Accessories,2.0,2623.95,5247.9,Mumbai
+ORD-20251005,2025-12-12,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1468.95,0.0,Hyderabad
+ORD-20251055,2025-12-21,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9973.95,9973.95,Mumbai
+ORD-20250721,2025-05-09,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Kolkata
+ORD-20250849,2025-10-31,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,2098.95,4197.9,Hyderabad
+ORD-20250768,2025-07-23,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Mumbai
+ORD-20250891,2025-11-18,True Wireless Earbuds,Mobile & Accessories,3.0,2623.95,7871.85,New Delhi
+ORD-20250315,2025-06-14,65W GaN USB-C Charger,Mobile & Accessories,4.0,2199.0,8796.0,Bengaluru
+ORD-20250480,31/12/2025,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,New Delhi
+ORD-20250320,2025-10-21,Ergonomic Wireless Mouse,Electronics,3.0,1234.05,3702.15,Mumbai
+ORD-20250399,2025-02-19,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20250507,2025-09-19,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,,Kolkata
+ORD-20250006,2025-03-12,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Hyderabad
+ORD-20250101,2025-10-18,Extended Desk Mat XL,Office & Workspace,2.0,733.95,1467.9,New Delhi
+ORD-20250661,2025-12-15,27-Inch IPS Full HD Monitor,Electronics,2.0,14999.0,29998.0,Hyderabad
+ORD-20250527,2025-02-17,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,New Delhi
+ORD-20250561,2025-12-01,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Bengaluru
+ORD-20250837,2025-10-24,True Wireless Earbuds,Mobile & Accessories,2.0,2374.05,4748.1,Kolkata
+ORD-20250333,2025-03-25,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Kolkata
+ORD-20251088,2025-02-15,Ergonomic Wireless Mouse,Electronics,5.0,1363.95,6819.75,Bengaluru
+ORD-20250171,2025-03-22,LED Desk Lamp with Dimmer,Office & Workspace,4.0,1329.05,5316.2,Bengaluru
+ORD-20250228,2025-05-10,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Hyderabad
+ORD-20250362,2025-10-19,Bluetooth Portable Speaker,Electronics,1.0,2659.05,2659.05,Bengaluru
+ORD-20250742,2025-03-21,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Pune
+ORD-20250662,2025-01-29,Wireless Noise-Cancelling Headphones,Electronics,2.0,4274.05,0.0,Bengaluru
+ORD-20250571,2025-06-09,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Pune
+ORD-20250067,2025-10-02,True Wireless Earbuds,Mobile & Accessories,4.0,2499.0,9996.0,Bengaluru
+ORD-20250068,2025-09-20,True Wireless Earbuds,Mobile & Accessories,1.0,2374.05,2374.05,Kolkata
+ORD-20250345,2025-01-15,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,New Delhi
+ORD-20250212,2025-09-28,Ergonomic Wireless Mouse,Electronics,2.0,1363.95,2727.9,Hyderabad
+ORD-20250013,2025-09-20,65W GaN USB-C Charger,Mobile & Accessories,3.0,2199.0,6597.0,Hyderabad
+ORD-20250582,2025-09-09,Wireless Noise-Cancelling Headphones,Electronics,4.0,4723.95,18895.8,New Delhi
+ORD-20250826,2025-03-02,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1999.0,5997.0,Kolkata
+ORD-20250300,2025-09-06,Smart Fitness Watch,Mobile & Accessories,1.0,4198.95,4198.95,Hyderabad
+ORD-20251000,2025-04-28,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1899.05,3798.1,Hyderabad
+ORD-20250784,2025-05-13,65W GaN USB-C Charger,Mobile & Accessories,3.0,2199.0,6597.0,New Delhi
+ORD-20250839,2025-02-12,65W GaN USB-C Charger,Mobile & Accessories,4.0,2199.0,8796.0,Mumbai
+ORD-20250454,2025-03-22,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1999.0,5997.0,Chennai
+ORD-20250719,2025-11-02,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Bengaluru
+ORD-20251159,2025-11-04,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Pune
+ORD-20250372,2025-12-26,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Mumbai
+ORD-20251163,2025-08-25,True Wireless Earbuds,Mobile & Accessories,3.0,2374.05,7122.15,New Delhi
+ORD-20250482,2025-04-16,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Kolkata
+ORD-20251141,2025-11-02,Wireless Noise-Cancelling Headphones,Electronics,2.0,4274.05,8548.1,New Delhi
+ORD-20250589,2025-12-26,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Mumbai
+ORD-20250479,11/09/2025,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Hyderabad
+ORD-20250274,2025-08-29,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Mumbai
+ORD-20250708,2025-11-19,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Mumbai
+ORD-20250238,2025-11-02,Electric Kettle 1.5L Steel,Home Appliances,1.0,1599.0,1599.0,Hyderabad
+ORD-20250756,2025-07-16,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Ahmedabad
+ORD-20250003,2025-06-06,Smart Fitness Watch,Mobile & Accessories,3.0,4198.95,12596.85,New Delhi
+ORD-20250007,2025-10-12,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,
+ORD-20250312,2025-10-02,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,2098.95,4197.9,Chennai
+ORD-20251050,2025-09-02,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Chennai
+ORD-20250847,2025-12-22,Magnetic Phone Stand,Mobile & Accessories,3.0,759.05,2277.15,Bengaluru
+ORD-20250579,2025-03-28,Smart Fitness Watch,Mobile & Accessories,2.0,4198.95,8397.9,Ahmedabad
+ORD-20251197,2025-08-05,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Hyderabad
+ORD-20250216,2025-05-27,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Mumbai
+ORD-20251134,2025-10-30,Extended Desk Mat XL,Office & Workspace,3.0,699.0,2097.0,Chennai
+ORD-20250028,2025-01-05,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,2098.95,6296.85,Bengaluru
+ORD-20251179,2025-12-27,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1999.0,7996.0,Bengaluru
+ORD-20250395,2025-05-29,Magnetic Phone Stand,Mobile & Accessories,2.0,838.95,1677.9,Bengaluru
+ORD-20251069,2025-05-22,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1329.05,2658.1,Mumbai
+ORD-20250808,2025-06-20,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Chennai
+ORD-20250715,2025-10-31,USB-C Multiport Hub,Electronics,2.0,1804.05,3608.1,Mumbai
+ORD-20250491,2025-09-19,Smart Fitness Watch,Mobile & Accessories,2.0,3999.0,7998.0,Hyderabad
+ORD-20250880,2025-07-19,Magnetic Phone Stand,Mobile & Accessories,1.0,759.05,759.05,Pune
+ORD-20250923,2025-11-13,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Mumbai
+ORD-20250355,2025-08-03,Smart Fitness Watch,Mobile & Accessories,3.0,3999.0,11997.0,Hyderabad
+ORD-20251071,2025-12-13,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Kolkata
+ORD-20250434,2025-05-27,Bluetooth Portable Speaker,Electronics,1.0,2938.95,2938.95,New Delhi
+ORD-20250257,2025-06-21,Bluetooth Portable Speaker,Electronics,2.0,2799.0,5598.0,Kolkata
+ORD-20250292,2025-02-14,Bluetooth Portable Speaker,Electronics,4.0,2799.0,11196.0,Mumbai
+ORD-20250026,2025-07-06,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,New Delhi
+ORD-20250337,2025-10-02,Magnetic Phone Stand,Mobile & Accessories,1.0,838.95,838.95,Bengaluru
+ORD-20250483,2025-10-29,Bluetooth Portable Speaker,Electronics,1.0,2938.95,2938.95,New Delhi
+ORD-20250048,2025-11-13,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Bengaluru
+ORD-20250319,2025-04-23,Smart Wi-Fi LED Bulb Pack,Home Appliances,2.0,1139.05,2278.1,Chennai
+ORD-20250107,2025-10-05,1080p HD Webcam,Electronics,2.0,2499.0,4998.0,Bengaluru
+ORD-20250941,2025-12-31,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250056,2025-06-25,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1999.0,7996.0,Chennai
+ORD-20250543,2025-12-03,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Chennai
+ORD-20250214,2025-12-17,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Mumbai
+ORD-20250121,2025-07-31,Extended Desk Mat XL,Office & Workspace,3.0,699.0,2097.0,Ahmedabad
+ORD-20250585,2025-12-18,Ergonomic Wireless Mouse,Electronics,3.0,1234.05,3702.15,  bengaluru 
+ORD-20251006,2025-09-24,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20251094,2025-11-05,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Bengaluru
+ORD-20250073,2025-12-27,Mechanical Gaming Keyboard,Electronics,,3134.05,3134.05,Hyderabad
+ORD-20250627,2025-07-08,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,Pune
+ORD-20250830,2025-04-02,True Wireless Earbuds,Mobile & Accessories,2.0,2374.05,4748.1,Mumbai
+ORD-20250524,2025-07-10,LED Desk Lamp with Dimmer,Office & Workspace,3.0,1329.05,3987.15,Kolkata
+ORD-20250615,2025-01-17,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1573.95,4721.85,Chennai
+ORD-20250928,2025-01-27,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Mumbai
+ORD-20250813,2025-12-23,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Bengaluru
+ORD-20250574,2025-02-24,65W GaN USB-C Charger,Mobile & Accessories,5.0,2199.0,10995.0,Bengaluru
+ORD-20250584,2025-03-26,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Hyderabad
+ORD-20250944,2025-03-27,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20250763,2025-08-27,65W GaN USB-C Charger,Mobile & Accessories,1.0,2089.05,2089.05,New Delhi
+ORD-20250326,2025-10-05,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Mumbai
+ORD-20250533,2025-11-21,1080p HD Webcam,Electronics,1.0,,2499.0,New Delhi
+ORD-20250960,2025-03-31,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1899.05,7596.2,Pune
+ORD-20250317,2025-11-05,1080p HD Webcam,Electronics,1.0,2499.0,2499.0,Hyderabad
+ORD-20251113,2025-12-09,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Kolkata
+ORD-20250992,2025-04-13,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Hyderabad
+ORD-20250549,2025-02-09,Ergonomic Wireless Mouse,Electronics,3.0,1363.95,4091.85,Mumbai
+ORD-20251080,2025-06-10,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250766,2025-08-09,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Hyderabad
+ORD-20250463,2025-12-26,1080p HD Webcam,Electronics,1.0,2374.05,2374.05,Mumbai
+ORD-20250568,2025-09-29,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Bengaluru
+ORD-20250061,2025-10-23,65W GaN USB-C Charger,Mobile & Accessories,2.0,2089.05,4178.1,Chennai
+ORD-20251200,2025-06-23,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,Pune
+ORD-20250093,2025-08-14,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1139.05,1139.05,New Delhi
+ORD-20250924,,65W GaN USB-C Charger,Mobile & Accessories,2.0,2089.05,4178.1,New Delhi
+ORD-20250428,2025-08-29,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1499.0,4497.0,Chennai
+ORD-20250352,2025-08-04,HEPA Air Purifier Compact,Home Appliances,3.0,6649.05,19947.15,Kolkata
+ORD-20250970,2025-05-19,True Wireless Earbuds,Mobile & Accessories,1.0,2374.05,2374.05,Pune
+ORD-20250281,31/07/2025,HEPA Air Purifier Compact,Home Appliances,1.0,6649.05,6649.05,Bengaluru
+ORD-20250523,2025-11-28,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,2098.95,6296.85,Mumbai
+ORD-20250433,2025-07-15,1080p HD Webcam,Electronics,2.0,2499.0,4998.0,Chennai
+ORD-20250360,2025-05-31,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Hyderabad
+ORD-20250459,2025-12-06,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Mumbai
+ORD-20250701,2025-06-30,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Hyderabad
+ORD-20250865,2025-11-28,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20251089,2025-03-12,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1573.95,4721.85,Ahmedabad
+ORD-20250515,2025-01-21,Magnetic Phone Stand,Mobile & Accessories,3.0,799.0,2397.0,New Delhi
+ORD-20250802,2025-03-03,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Hyderabad
+ORD-20250183,2025-10-10,Extended Desk Mat XL,Office & Workspace,5.0,733.95,3669.75,Ahmedabad
+ORD-20250666,2025-11-28,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Mumbai
+ORD-20250669,2025-05-23,Ergonomic Wireless Mouse,Electronics,1.0,1363.95,1363.95,New Delhi
+ORD-20250111,2025-07-29,Ergonomic Wireless Mouse,Electronics,4.0,1234.05,4936.2,Bengaluru
+ORD-20250371,2025-04-08,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,2098.95,6296.85,Chennai
+ORD-20250240,2025-03-20,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Pune
+ORD-20250766,2025-08-09,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Hyderabad
+ORD-20250653,2025-02-05,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Mumbai
+ORD-20250616,2025-12-21,Smart Fitness Watch,Mobile & Accessories,2.0,3999.0,7998.0,Mumbai
+ORD-20250205,2025-11-23,Electric Kettle 1.5L Steel,Home Appliances,2.0,1599.0,3198.0,Hyderabad
+ORD-20251063,2025-07-31,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Mumbai
+ORD-20250262,2025-12-06,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Kolkata
+ORD-20250893,2025-07-21,Portable SSD 1TB,Electronics,2.0,7499.0,14998.0,Bengaluru
+ORD-20251009,2025-04-07,USB-C Multiport Hub,Electronics,2.0,1804.05,3608.1,Mumbai
+ORD-20250340,2025-08-25,Adjustable Aluminum Laptop Stand,Office & Workspace,5.0,1424.05,7120.25,Pune
+ORD-20250844,2025-03-03,Wireless Noise-Cancelling Headphones,Electronics,4.0,4499.0,17996.0,Hyderabad
+ORD-20250573,2025-06-21,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Mumbai
+ORD-20250975,2025-07-17,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,New Delhi
+ORD-20250184,19/12/2025,Mechanical Gaming Keyboard,Electronics,1.0,3134.05,3134.05,New Delhi
+ORD-20250138,2025-05-14,Smart Wi-Fi LED Bulb Pack,Home Appliances,3.0,1199.0,3597.0,New Delhi
+ORD-20251182,2025-11-17,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20250732,2025-02-15,Bluetooth Portable Speaker,Electronics,3.0,2659.05,7977.15,Bengaluru
+ORD-20250786,2025-08-08,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Kolkata
+ORD-20250081,2025-05-16,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1573.95,1573.95,Ahmedabad
+ORD-20251139,2025-08-03,65W GaN USB-C Charger,Mobile & Accessories,4.0,2089.05,8356.2,Pune
+ORD-20250821,2025-05-19,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Kolkata
+ORD-20250789,2025-02-26,Ergonomic Wireless Mouse,Electronics,2.0,1234.05,2468.1,Bengaluru
+ORD-20250030,2025-04-29,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Bengaluru
+ORD-20250773,2025-07-26,True Wireless Earbuds,Mobile & Accessories,1.0,2374.05,2374.05,Kolkata
+ORD-20250166,2025-01-02,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Mumbai
+ORD-20250249,2025-11-06,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Mumbai
+ORD-20250308,2025-07-08,Magnetic Phone Stand,Mobile & Accessories,3.0,799.0,2397.0,New Delhi
+ORD-20250809,2025-07-17,Mechanical Gaming Keyboard,Electronics,4.0,3299.0,13196.0,New Delhi
+ORD-20251097,2025-01-03,Portable SSD 1TB,Electronics,1.0,7124.05,7124.05,Chennai
+ORD-20250347,2025-12-27,Magnetic Phone Stand,Mobile & Accessories,1.0,759.05,759.05,Chennai
+ORD-20250335,2025-05-04,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Pune
+ORD-20250286,2025-06-04,Wireless Noise-Cancelling Headphones,Electronics,2.0,4274.05,8548.1,New Delhi
+ORD-20250988,25/03/2025,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Bengaluru
+ORD-20250098,2025-06-15,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,New Delhi
+ORD-20250709,2025-11-22,LED Desk Lamp with Dimmer,Office & Workspace,,1399.0,1399.0,Mumbai
+ORD-20251058,2025-02-05,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Hyderabad
+ORD-20250949,2025-04-01,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Bengaluru
+ORD-20251031,2025-09-05,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Bengaluru
+ORD-20250987,2025-10-27,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Hyderabad
+ORD-20250986,2025-05-27,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1999.0,5997.0,Mumbai
+ORD-20251188,2025-08-01,1080p HD Webcam,Electronics,3.0,2499.0,7497.0,Chennai
+ORD-20250889,2025-01-09,LED Desk Lamp with Dimmer,Office & Workspace,4.0,1399.0,5596.0,Bengaluru
+ORD-20250714,2025-11-24,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,2098.95,8395.8,Mumbai
+ORD-20250066,,65W GaN USB-C Charger,Mobile & Accessories,2.0,2308.95,4617.9,Mumbai
+ORD-20250757,2025-02-14,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1258.95,1258.95,New Delhi
+ORD-20250771,2025-07-16,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Hyderabad
+ORD-20250590,2025-06-04,Adjustable Aluminum Laptop Stand,Office & Workspace,5.0,1499.0,7495.0,Chennai
+ORD-20251168,2025-02-26,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,2098.95,4197.9,Bengaluru
+ORD-20251120,2025-09-21,Bluetooth Portable Speaker,Electronics,2.0,2938.95,5877.9,New Delhi
+ORD-20250303,2025-03-12,Smart Fitness Watch,Mobile & Accessories,2.0,3799.05,7598.1,Chennai
+ORD-20250255,2025-12-30,1080p HD Webcam,Electronics,2.0,2499.0,4998.0,Bengaluru
+ORD-20250997,2025-12-24,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Mumbai
+ORD-20250969,2025-11-14,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Mumbai
+ORD-20250313,2025-12-15,LED Desk Lamp with Dimmer,Office & Workspace,4.0,1399.0,5596.0,Pune
+ORD-20250550,2025-10-06,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Bengaluru
+ORD-20250222,2025-10-19,1080p HD Webcam,Electronics,5.0,2374.05,11870.25,Bengaluru
+ORD-20250478,2025-10-06,Wireless Noise-Cancelling Headphones,Electronics,2.0,4723.95,9447.9,Bengaluru
+ORD-20250389,2025-04-18,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Chennai
+ORD-20250236,2025-10-23,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250840,2025-08-29,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1329.05,1329.05,Bengaluru
+ORD-20251137,2025-11-16,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,New Delhi
+ORD-20250738,2025-02-17,Smart Wi-Fi LED Bulb Pack,Home Appliances,2.0,1199.0,2398.0,Mumbai
+ORD-20250306,2025-03-24,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1999.0,1999.0,Mumbai
+ORD-20251132,2025-04-22,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1573.95,1573.95,Pune
+ORD-20250576,2025-04-04,1080p HD Webcam,Electronics,2.0,2499.0,4998.0,Bengaluru
+ORD-20250799,2025-12-17,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Mumbai
+ORD-20250953,2025-08-27,Extended Desk Mat XL,Office & Workspace,2.0,699.0,1398.0,New Delhi
+ORD-20251160,2025-09-20,Extended Desk Mat XL,Office & Workspace,3.0,699.0,2097.0,Mumbai
+ORD-20250250,2025-04-28,Ergonomic Wireless Mouse,Electronics,4.0,1299.0,5196.0,Kolkata
+ORD-20250940,2025-09-13,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Pune
+ORD-20250072,2025-08-23,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1499.0,2998.0,Hyderabad
+ORD-20250095,2025-06-28,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Mumbai
+ORD-20250567,2025-04-26,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1999.0,5997.0,Hyderabad
+ORD-20250034,2025-06-10,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1573.95,1573.95,Kolkata
+ORD-20251086,2025-09-28,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1573.95,6295.8,Hyderabad
+ORD-20250449,2025-05-26,Portable SSD 1TB,Electronics,1.0,7124.05,7124.05,Mumbai
+ORD-20250446,2025-04-15,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Hyderabad
+ORD-20251067,2025-10-09,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Mumbai
+ORD-20250755,2025-12-12,True Wireless Earbuds,Mobile & Accessories,3.0,2623.95,7871.85,Pune
+ORD-20250707,2025-01-31,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Hyderabad
+ORD-20250078,2025-12-01,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1199.0,1199.0,Chennai
+ORD-20250085,2025-09-28,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Hyderabad
+ORD-20250947,2025-05-13,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,Kolkata
+ORD-20250083,2025-09-05,Mechanical Gaming Keyboard,Electronics,3.0,3299.0,9897.0,Bengaluru
+ORD-20250458,2025-02-14,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1573.95,1573.95,Mumbai
+ORD-20251047,2025-11-01,1080p HD Webcam,Electronics,2.0,2623.95,5247.9,Hyderabad
+ORD-20250437,2025-10-16,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9973.95,9973.95,New Delhi
+ORD-20250611,2025-11-15,Smart Fitness Watch,Mobile & Accessories,2.0,3799.05,7598.1,Hyderabad
+ORD-20250926,2025-09-09,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,Mumbai
+ORD-20250405,2025-09-23,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,New Delhi
+ORD-20251066,2025-03-29,Extended Desk Mat XL,Office & Workspace,2.0,699.0,1398.0,Mumbai
+ORD-20250630,2025-09-02,True Wireless Earbuds,Mobile & Accessories,4.0,2499.0,9996.0,Bengaluru
+ORD-20250672,2025-06-17,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1999.0,5997.0,Hyderabad
+ORD-20250105,2025-11-13,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Bengaluru
+ORD-20250558,2025-10-08,65W GaN USB-C Charger,Mobile & Accessories,5.0,2199.0,10995.0,Mumbai
+ORD-20251007,2025-01-27,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Hyderabad
+ORD-20250063,2025-07-06,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Mumbai
+ORD-20250282,2025-05-07,Mechanical Gaming Keyboard,Electronics,3.0,3463.95,10391.85,Hyderabad
+ORD-20250899,2025-08-27,Electric Kettle 1.5L Steel,Home Appliances,1.0,1678.95,1678.95,Mumbai
+ORD-20250239,2025-07-29,LED Desk Lamp with Dimmer,Office & Workspace,5.0,1399.0,6995.0,Chennai
+ORD-20250224,2025-02-27,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1424.05,1424.05,Chennai
+ORD-20250146,2025-01-02,Wireless Noise-Cancelling Headphones,Electronics,1.0,,4499.0,New Delhi
+ORD-20251140,06/05/2025,Extended Desk Mat XL,Office & Workspace,4.0,664.05,2656.2,Bengaluru
+ORD-20250374,2025-11-13,Ergonomic Wireless Mouse,Electronics,2.0,1363.95,2727.9,Chennai
+ORD-20250119,2025-12-22,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Bengaluru
+ORD-20250833,2025-08-20,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,Hyderabad
+ORD-20250251,2025-02-22,Mechanical Gaming Keyboard,Electronics,2.0,3134.05,6268.1,Bengaluru
+ORD-20251178,2025-01-13,Ergonomic Wireless Mouse,Electronics,4.0,1299.0,5196.0,Bengaluru
+ORD-20250010,2025-11-26,USB-C Multiport Hub,Electronics,3.0,1899.0,5697.0,Bengaluru
+ORD-20250450,2025-04-21,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Mumbai
+ORD-20250909,2025-01-06,Electric Kettle 1.5L Steel,Home Appliances,2.0,1519.05,3038.1,Mumbai
+ORD-20250390,2025-12-14,Extended Desk Mat XL,Office & Workspace,1.0,699.0,699.0,Kolkata
+ORD-20251138,2025-01-24,Ergonomic Wireless Mouse,Electronics,3.0,1234.05,3702.15,Chennai
+ORD-20250937,2025-12-30,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1424.05,4272.15,Ahmedabad
+ORD-20250461,2025-12-10,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,New Delhi
+ORD-20251126,2025-09-11,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Mumbai
+ORD-20250145,2025-08-29,Wireless Noise-Cancelling Headphones,Electronics,4.0,4499.0,17996.0,Bengaluru
+ORD-20250502,2025-01-19,Smart Wi-Fi LED Bulb Pack,Home Appliances,2.0,1258.95,2517.9,Hyderabad
+ORD-20251129,2025-06-04,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1499.0,2998.0,Hyderabad
+ORD-20250540,2025-03-25,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Chennai
+ORD-20250178,2025-06-11,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Hyderabad
+ORD-20251180,2025-10-10,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9024.05,9024.05,Bengaluru
+ORD-20250724,2025-10-14,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Ahmedabad
+ORD-20250606,2025-03-13,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,Mumbai
+ORD-20250524,2025-07-10,LED Desk Lamp with Dimmer,Office & Workspace,3.0,1329.05,3987.15,Kolkata
+ORD-20250008,2025-03-15,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Hyderabad
+ORD-20251091,2025-01-02,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Kolkata
+ORD-20250876,14/03/2025,Ergonomic Wireless Mouse,Electronics,4.0,1299.0,5196.0,Bengaluru
+ORD-20250358,2025-11-21,True Wireless Earbuds,Mobile & Accessories,4.0,2499.0,9996.0,Bengaluru
+ORD-20250330,2025-07-08,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,Pune
+ORD-20251142,2025-06-25,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9973.95,9973.95,Hyderabad
+ORD-20250863,2025-08-28,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Bengaluru
+ORD-20250259,2025-07-10,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Mumbai
+ORD-20250903,2025-09-24,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Bengaluru
+ORD-20250927,2025-05-05,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Hyderabad
+ORD-20250803,2025-04-30,Extended Desk Mat XL,Office & Workspace,1.0,664.05,664.05,New Delhi
+ORD-20250623,2025-05-22,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,New Delhi
+ORD-20250862,2025-03-13,Portable SSD 1TB,Electronics,1.0,,7499.0,Hyderabad
+ORD-20250526,2025-07-23,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Mumbai
+ORD-20250845,2025-03-10,Portable SSD 1TB,Electronics,1.0,7124.05,7124.05,Bengaluru
+ORD-20250843,2025-10-08,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,New Delhi
+ORD-20250779,2025-03-27,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Kolkata
+ORD-20251162,2025-10-28,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Pune
+ORD-20250441,2025-02-12,Extended Desk Mat XL,Office & Workspace,1.0,733.95,733.95,Mumbai
+ORD-20250532,2025-12-07,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Mumbai
+ORD-20250998,2025-05-19,Ergonomic Wireless Mouse,Electronics,4.0,1299.0,5196.0,Bengaluru
+ORD-20250229,2025-06-10,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Mumbai
+ORD-20251062,2025-09-02,USB-C Multiport Hub,Electronics,1.0,1993.95,1993.95,Mumbai
+ORD-20250213,2025-12-19,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Mumbai
+ORD-20250080,2025-07-23,USB-C Multiport Hub,Electronics,2.0,1993.95,3987.9,  new delhi 
+ORD-20250149,2025-01-09,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1329.05,1329.05,New Delhi
+ORD-20250614,2025-07-29,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,New Delhi
+ORD-20250733,2025-04-28,Extended Desk Mat XL,Office & Workspace,3.0,733.95,2201.85,Mumbai
+ORD-20250870,2025-12-31,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,  chennai 
+ORD-20250134,2025-10-14,Electric Kettle 1.5L Steel,Home Appliances,1.0,1678.95,1678.95,Mumbai
+ORD-20250810,2025-04-20,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Hyderabad
+ORD-20250409,2025-05-24,Smart Fitness Watch,Mobile & Accessories,4.0,3999.0,15996.0,Ahmedabad
+ORD-20251184,2025-09-20,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,Mumbai
+ORD-20250508,2025-09-06,1080p HD Webcam,Electronics,1.0,2499.0,2499.0,New Delhi
+ORD-20250912,2025-10-27,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Hyderabad
+ORD-20250505,2025-03-13,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Kolkata
+ORD-20251122,2025-08-03,Smart Fitness Watch,Mobile & Accessories,1.0,3799.05,3799.05,Hyderabad
+ORD-20250348,2025-10-23,Ergonomic Wireless Mouse,Electronics,2.0,1363.95,2727.9,Pune
+ORD-20250387,2025-09-08,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1499.0,4497.0,Hyderabad
+ORD-20250001,2025-10-21,LED Desk Lamp with Dimmer,Office & Workspace,3.0,1399.0,4197.0,Bengaluru
+ORD-20250361,2025-09-05,Mechanical Gaming Keyboard,Electronics,2.0,3299.0,6598.0,Hyderabad
+ORD-20251187,2025-12-20,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Mumbai
+ORD-20250476,2025-03-25,Smart Fitness Watch,Mobile & Accessories,1.0,4198.95,4198.95,Hyderabad
+ORD-20251119,2025-07-19,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,  new delhi 
+ORD-20250781,2025-03-23,True Wireless Earbuds,Mobile & Accessories,2.0,2623.95,5247.9,  mumbai 
+ORD-20250173,2025-10-21,Adjustable Aluminum Laptop Stand,Office & Workspace,,1499.0,2998.0,Bengaluru
+ORD-20250451,2025-08-31,1080p HD Webcam,Electronics,2.0,2499.0,4998.0,Ahmedabad
+ORD-20250126,2025-06-03,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,,Pune
+ORD-20250991,2025-04-09,27-Inch IPS Full HD Monitor,Electronics,2.0,14999.0,29998.0,Mumbai
+ORD-20250531,2025-12-06,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1499.0,4497.0,New Delhi
+ORD-20250091,2025-01-07,True Wireless Earbuds,Mobile & Accessories,1.0,2623.95,2623.95,Bengaluru
+ORD-20251183,2025-12-18,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Mumbai
+ORD-20250182,2025-09-21,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Mumbai
+ORD-20250683,2025-09-30,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Mumbai
+ORD-20250415,2025-11-05,USB-C Multiport Hub,Electronics,4.0,1899.0,7596.0,Mumbai
+ORD-20250252,2025-11-29,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1499.0,2998.0,Ahmedabad
+ORD-20250070,2025-11-28,27-Inch IPS Full HD Monitor,Electronics,1.0,,15748.95,Bengaluru
+ORD-20250132,2025-06-24,USB-C Multiport Hub,Electronics,2.0,1993.95,3987.9,Mumbai
+ORD-20250301,2025-09-28,1080p HD Webcam,Electronics,2.0,2623.95,5247.9,Pune
+ORD-20250693,2025-07-15,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Pune
+ORD-20250327,2025-07-23,Smart Fitness Watch,Mobile & Accessories,2.0,4198.95,8397.9,Ahmedabad
+ORD-20251196,2025-04-21,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Hyderabad
+ORD-20250500,2025-08-31,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,New Delhi
+ORD-20250705,2025-08-19,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,New Delhi
+ORD-20250964,2025-01-07,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,New Delhi
+ORD-20250496,2025-01-25,Ergonomic Wireless Mouse,Electronics,2.0,1234.05,2468.1,Kolkata
+ORD-20250339,2025-10-30,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Hyderabad
+ORD-20251002,2025-07-21,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Mumbai
+ORD-20250165,2025-01-14,USB-C Multiport Hub,Electronics,3.0,1899.0,5697.0,Chennai
+ORD-20250029,21/07/2025,Smart Wi-Fi LED Bulb Pack,Home Appliances,2.0,1199.0,2398.0,New Delhi
+ORD-20250517,2025-01-09,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Bengaluru
+ORD-20250194,2025-07-26,Ergonomic Wireless Mouse,Electronics,2.0,1363.95,2727.9,Bengaluru
+ORD-20250877,2025-08-25,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Chennai
+ORD-20250807,2025-08-06,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20250170,2025-11-20,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Ahmedabad
+ORD-20250904,2025-05-21,USB-C Multiport Hub,Electronics,3.0,1899.0,5697.0,Mumbai
+ORD-20250174,2025-11-21,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1573.95,1573.95,Bengaluru
+ORD-20250519,2025-10-20,True Wireless Earbuds,Mobile & Accessories,1.0,2623.95,2623.95,Mumbai
+ORD-20251173,2025-09-18,Smart Fitness Watch,Mobile & Accessories,2.0,3799.05,7598.1,Hyderabad
+ORD-20251199,2025-02-14,HEPA Air Purifier Compact,Home Appliances,3.0,6999.0,20997.0,New Delhi
+ORD-20250492,2025-08-01,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,New Delhi
+ORD-20250074,2025-06-28,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Chennai
+ORD-20251020,2025-08-01,Smart Fitness Watch,Mobile & Accessories,3.0,3999.0,11997.0,Chennai
+ORD-20250588,2025-07-23,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Bengaluru
+ORD-20250235,2025-06-17,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,New Delhi
+ORD-20250215,2025-11-29,Bluetooth Portable Speaker,Electronics,4.0,2799.0,11196.0,Chennai
+ORD-20250985,2025-06-20,USB-C Multiport Hub,Electronics,4.0,1804.05,7216.2,New Delhi
+ORD-20250133,2025-05-18,Ergonomic Wireless Mouse,Electronics,1.0,1363.95,1363.95,Mumbai
+ORD-20250804,2025-08-21,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Pune
+ORD-20250761,2025-01-09,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Bengaluru
+ORD-20250978,2025-11-25,True Wireless Earbuds,Mobile & Accessories,2.0,2374.05,4748.1,Ahmedabad
+ORD-20250186,2025-04-14,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1329.05,2658.1,Pune
+ORD-20250042,2025-04-09,True Wireless Earbuds,Mobile & Accessories,1.0,2374.05,2374.05,  new delhi 
+ORD-20250109,2025-12-30,Ergonomic Mesh Office Chair,Office & Workspace,2.0,9499.0,18998.0,Bengaluru
+ORD-20250963,2025-08-07,Fast Charging Power Bank 20000mAh,Mobile & Accessories,5.0,1999.0,9995.0,New Delhi
+ORD-20250569,2025-10-12,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Bengaluru
+ORD-20250674,2025-05-19,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,New Delhi
+ORD-20251035,2025-10-26,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,,Bengaluru
+ORD-20251176,2025-07-17,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Mumbai
+ORD-20250484,2025-02-11,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1999.0,1999.0,Kolkata
+ORD-20250469,2025-03-22,True Wireless Earbuds,Mobile & Accessories,1.0,2374.05,2374.05,Pune
+ORD-20250025,2025-08-03,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Bengaluru
+ORD-20251149,2025-10-01,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,Hyderabad
+ORD-20251175,2025-09-17,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Bengaluru
+ORD-20251125,2025-07-09,Smart Fitness Watch,Mobile & Accessories,2.0,3999.0,7998.0,Bengaluru
+ORD-20251033,2025-12-16,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,Hyderabad
+ORD-20250367,2025-07-31,Bluetooth Portable Speaker,Electronics,1.0,2938.95,2938.95,Bengaluru
+ORD-20250873,2025-04-23,True Wireless Earbuds,Mobile & Accessories,5.0,2499.0,0.0,Pune
+ORD-20251074,2025-12-08,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1499.0,4497.0,Mumbai
+ORD-20250384,2025-04-25,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Kolkata
+ORD-20250455,2025-09-28,Magnetic Phone Stand,Mobile & Accessories,4.0,799.0,3196.0,Chennai
+ORD-20250265,2025-07-07,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Mumbai
+ORD-20250788,2025-04-14,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20251166,2025-03-15,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Pune
+ORD-20250445,2025-06-21,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Chennai
+ORD-20250396,2025-04-22,Smart Wi-Fi LED Bulb Pack,Home Appliances,3.0,1199.0,3597.0,Bengaluru
+ORD-20250769,2025-10-27,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Kolkata
+ORD-20250177,2025-06-01,Smart Wi-Fi LED Bulb Pack,Home Appliances,2.0,1199.0,2398.0,Bengaluru
+ORD-20250019,2025-03-16,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Mumbai
+ORD-20250731,2025-05-30,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Mumbai
+ORD-20250846,2025-11-22,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Mumbai
+ORD-20250596,2025-11-06,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Chennai
+ORD-20250062,2025-07-25,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20250273,2025-09-04,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,New Delhi
+ORD-20251147,2025-05-19,True Wireless Earbuds,Mobile & Accessories,4.0,2623.95,10495.8,Bengaluru
+ORD-20250279,2025-12-24,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,Chennai
+ORD-20250875,2025-05-28,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Hyderabad
+ORD-20250695,2025-07-16,65W GaN USB-C Charger,Mobile & Accessories,2.0,2199.0,4398.0,New Delhi
+ORD-20250369,2025-01-07,Ergonomic Wireless Mouse,Electronics,5.0,1299.0,6495.0,Bengaluru
+ORD-20250922,2025-05-30,Ergonomic Wireless Mouse,Electronics,1.0,1363.95,1363.95,Ahmedabad
+ORD-20250851,2025-05-09,Ergonomic Wireless Mouse,Electronics,2.0,1234.05,2468.1,Chennai
+ORD-20250894,2025-03-19,True Wireless Earbuds,Mobile & Accessories,5.0,2374.05,11870.25,Mumbai
+ORD-20250746,2025-11-26,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Pune
+ORD-20250979,2025-04-30,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Hyderabad
+ORD-20250548,2025-07-25,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1899.05,,New Delhi
+ORD-20250915,2025-05-03,Ergonomic Wireless Mouse,Electronics,2.0,1363.95,2727.9,Chennai
+ORD-20250689,2025-04-23,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Chennai
+ORD-20250936,2025-03-02,Mechanical Gaming Keyboard,Electronics,1.0,3134.05,3134.05,
+ORD-20250457,2025-07-01,Portable SSD 1TB,Electronics,1.0,7124.05,7124.05,Bengaluru
+ORD-20250394,2025-02-20,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,New Delhi
+ORD-20250676,2025-07-19,Extended Desk Mat XL,Office & Workspace,2.0,664.05,1328.1,Kolkata
+ORD-20250948,2025-10-24,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Hyderabad
+ORD-20251003,2025-04-19,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Bengaluru
+ORD-20250376,2025-11-29,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20250413,2025-12-31,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1999.0,1999.0,New Delhi
+ORD-20250075,2025-10-20,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20251143,2025-10-28,Electric Kettle 1.5L Steel,Home Appliances,3.0,1599.0,4797.0,Bengaluru
+ORD-20251027,2025-05-29,Ergonomic Wireless Mouse,Electronics,2.0,1234.05,2468.1,Chennai
+ORD-20250501,2025-01-20,Smart Wi-Fi LED Bulb Pack,Home Appliances,3.0,1199.0,3597.0,Mumbai
+ORD-20250831,2025-04-15,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,New Delhi
+ORD-20250617,2025-04-07,True Wireless Earbuds,Mobile & Accessories,3.0,2374.05,7122.15,Pune
+ORD-20250115,2025-05-29,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,2098.95,6296.85,Chennai
+ORD-20250418,2025-04-16,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20250602,2025-10-21,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Pune
+ORD-20250605,2025-06-11,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Mumbai
+ORD-20250090,2025-10-17,Smart Fitness Watch,Mobile & Accessories,1.0,4198.95,4198.95,Hyderabad
+ORD-20251170,2025-11-22,Ergonomic Wireless Mouse,Electronics,1.0,1363.95,1363.95,Pune
+ORD-20250499,2025-12-06,Wireless Noise-Cancelling Headphones,Electronics,4.0,4499.0,17996.0,Chennai
+ORD-20250911,2025-02-14,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Mumbai
+ORD-20250918,2025-10-03,Extended Desk Mat XL,Office & Workspace,2.0,699.0,1398.0,Chennai
+ORD-20250975,2025-07-17,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,New Delhi
+ORD-20250012,2025-10-18,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Bengaluru
+ORD-20250397,2025-11-20,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Hyderabad
+ORD-20250782,2025-09-03,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1468.95,2937.9,Pune
+ORD-20250556,2025-06-20,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1999.0,1999.0,Bengaluru
+ORD-20250043,2025-10-24,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Hyderabad
+ORD-20250168,2025-08-09,Electric Kettle 1.5L Steel,Home Appliances,2.0,1599.0,3198.0,New Delhi
+ORD-20250417,2025-06-17,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Hyderabad
+ORD-20250577,2025-03-07,65W GaN USB-C Charger,Mobile & Accessories,1.0,2089.05,2089.05,New Delhi
+ORD-20250268,2025-11-26,Smart Fitness Watch,Mobile & Accessories,3.0,3799.05,11397.15,Mumbai
+ORD-20250842,2025-10-08,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Bengaluru
+ORD-20250427,2025-04-09,Electric Kettle 1.5L Steel,Home Appliances,4.0,1599.0,6396.0,New Delhi
+ORD-20250691,2025-10-26,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Ahmedabad
+ORD-20250545,2025-08-29,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,Bengaluru
+ORD-20251144,2025-04-16,Electric Kettle 1.5L Steel,Home Appliances,1.0,1678.95,1678.95,Bengaluru
+ORD-20250675,2025-11-16,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1329.05,1329.05,New Delhi
+ORD-20250690,2025-05-01,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Chennai
+ORD-20251076,2025-10-10,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Chennai
+ORD-20251198,2025-06-18,1080p HD Webcam,Electronics,5.0,2374.05,11870.25,New Delhi
+ORD-20251023,2025-03-14,Magnetic Phone Stand,Mobile & Accessories,5.0,799.0,3995.0,Bengaluru
+ORD-20250919,2025-04-27,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Bengaluru
+ORD-20250258,2025-12-23,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20250336,04/12/2025,Bluetooth Portable Speaker,Electronics,3.0,2799.0,8397.0,New Delhi
+ORD-20250016,2025-05-29,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Pune
+ORD-20250938,2025-06-01,Bluetooth Portable Speaker,Electronics,3.0,2799.0,8397.0,Pune
+ORD-20250325,2025-04-27,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Mumbai
+ORD-20250608,2025-10-23,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Hyderabad
+ORD-20251075,2025-03-16,Wireless Noise-Cancelling Headphones,Electronics,2.0,4723.95,9447.9,Hyderabad
+ORD-20250819,2025-02-21,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Bengaluru
+ORD-20250223,2025-03-01,Smart Fitness Watch,Mobile & Accessories,4.0,3999.0,15996.0,Ahmedabad
+ORD-20250180,2025-11-11,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,New Delhi
+ORD-20250100,2025-08-07,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,New Delhi
+ORD-20250758,2025-12-07,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,Hyderabad
+ORD-20250522,2025-03-15,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Mumbai
+ORD-20250762,2025-03-15,Smart Fitness Watch,Mobile & Accessories,4.0,3999.0,,Pune
+ORD-20250023,2025-07-22,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Bengaluru
+ORD-20250357,2025-03-14,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Mumbai
+ORD-20250734,2025-06-11,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,New Delhi
+ORD-20250999,2025-01-11,True Wireless Earbuds,Mobile & Accessories,2.0,2623.95,5247.9,Hyderabad
+ORD-20251133,2025-06-16,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Bengaluru
+ORD-20250612,2025-07-15,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Mumbai
+ORD-20251040,21/12/2025,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20250341,2025-12-05,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,New Delhi
+ORD-20250432,2025-11-11,USB-C Multiport Hub,Electronics,2.0,1804.05,3608.1,Bengaluru
+ORD-20250886,2025-06-17,Mechanical Gaming Keyboard,Electronics,1.0,3134.05,3134.05,Bengaluru
+ORD-20250218,2025-10-31,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1499.0,2998.0,New Delhi
+ORD-20250204,2025-03-03,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,  new delhi 
+ORD-20250942,2025-05-26,Bluetooth Portable Speaker,Electronics,1.0,2659.05,2659.05,Mumbai
+ORD-20250959,2025-07-26,USB-C Multiport Hub,Electronics,5.0,1804.05,9020.25,Mumbai
+ORD-20250094,2025-10-08,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1199.0,1199.0,New Delhi
+ORD-20250874,2025-02-11,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,New Delhi
+ORD-20250069,2025-03-30,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1573.95,3147.9,Pune
+ORD-20250931,2025-11-17,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,Mumbai
+ORD-20250285,2025-10-24,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Mumbai
+ORD-20250697,2025-07-11,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Hyderabad
+ORD-20250086,2025-11-29,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Pune
+ORD-20250435,2025-06-15,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1999.0,1999.0,Mumbai
+ORD-20250900,2025-06-30,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1999.0,7996.0,Pune
+ORD-20250154,2025-01-29,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Hyderabad
+ORD-20250076,2025-03-03,Bluetooth Portable Speaker,Electronics,1.0,2938.95,2938.95,Pune
+ORD-20251064,2025-06-17,Extended Desk Mat XL,Office & Workspace,2.0,664.05,1328.1,Mumbai
+ORD-20250581,2025-06-14,Mechanical Gaming Keyboard,Electronics,4.0,3463.95,13855.8,Mumbai
+ORD-20250447,2025-05-19,Mechanical Gaming Keyboard,Electronics,4.0,3299.0,13196.0,Pune
+ORD-20250704,2025-10-29,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Pune
+ORD-20250189,2025-04-06,Ergonomic Wireless Mouse,Electronics,2.0,1363.95,2727.9,New Delhi
+ORD-20250272,30/01/2025,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1999.0,5997.0,Bengaluru
+ORD-20250237,2025-10-30,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Bengaluru
+ORD-20250488,2025-12-02,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Pune
+ORD-20251181,2025-11-17,Mechanical Gaming Keyboard,Electronics,2.0,3134.05,6268.1,New Delhi
+ORD-20250560,2025-08-17,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Pune
+ORD-20250118,2025-09-12,Portable SSD 1TB,Electronics,1.0,7124.05,7124.05,Bengaluru
+ORD-20250638,2025-02-27,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Mumbai
+ORD-20251098,2025-12-25,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,Pune
+ORD-20250751,2025-02-21,Bluetooth Portable Speaker,Electronics,2.0,2799.0,5598.0,New Delhi
+ORD-20250513,2025-09-19,Magnetic Phone Stand,Mobile & Accessories,2.0,799.0,1598.0,Hyderabad
+ORD-20250634,2025-10-08,Ergonomic Wireless Mouse,Electronics,1.0,1234.05,1234.05,Hyderabad
+ORD-20250814,2025-10-21,True Wireless Earbuds,Mobile & Accessories,4.0,2499.0,9996.0,  bengaluru 
+ORD-20251037,2025-09-17,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Bengaluru
+ORD-20250887,2025-05-25,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9973.95,9973.95,New Delhi
+ORD-20250127,2025-12-14,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Bengaluru
+ORD-20250791,2025-07-11,Smart Wi-Fi LED Bulb Pack,Home Appliances,3.0,1258.95,3776.85,Bengaluru
+ORD-20250117,2025-07-27,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Kolkata
+ORD-20250474,2025-10-24,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,New Delhi
+ORD-20250741,2025-11-03,65W GaN USB-C Charger,Mobile & Accessories,3.0,2199.0,6597.0,Bengaluru
+ORD-20251032,2025-01-14,65W GaN USB-C Charger,Mobile & Accessories,2.0,2199.0,4398.0,Mumbai
+ORD-20250058,2025-06-09,1080p HD Webcam,Electronics,2.0,2374.05,4748.1,Bengaluru
+ORD-20250604,2025-10-24,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,Mumbai
+ORD-20250787,2025-08-25,Fast Charging Power Bank 20000mAh,Mobile & Accessories,,1999.0,1999.0,New Delhi
+ORD-20251010,2025-12-19,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Ahmedabad
+ORD-20250657,2025-09-15,USB-C Multiport Hub,Electronics,1.0,1804.05,0.0,Bengaluru
+ORD-20250939,2025-07-23,True Wireless Earbuds,Mobile & Accessories,4.0,2499.0,,Mumbai
+ORD-20251190,2025-04-06,True Wireless Earbuds,Mobile & Accessories,2.0,2374.05,4748.1,Hyderabad
+ORD-20250106,2025-06-16,Electric Kettle 1.5L Steel,Home Appliances,3.0,1678.95,5036.85,Mumbai
+ORD-20250636,2025-01-04,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,New Delhi
+ORD-20250370,06/09/2025,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Pune
+ORD-20250269,2025-02-11,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,2098.95,4197.9,Ahmedabad
+ORD-20250656,2025-11-06,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Bengaluru
+ORD-20250820,2025-05-07,Smart Fitness Watch,Mobile & Accessories,2.0,3999.0,7998.0,Kolkata
+ORD-20250823,2025-05-20,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1573.95,3147.9,Pune
+ORD-20250047,2025-03-24,HEPA Air Purifier Compact,Home Appliances,2.0,6999.0,13998.0,Kolkata
+ORD-20250350,2025-09-12,65W GaN USB-C Charger,Mobile & Accessories,2.0,2199.0,4398.0,New Delhi
+ORD-20250774,2025-05-09,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,New Delhi
+ORD-20250196,2025-09-03,1080p HD Webcam,Electronics,2.0,2499.0,4998.0,Bengaluru
+ORD-20250103,2025-02-25,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Mumbai
+ORD-20250005,2025-10-22,HEPA Air Purifier Compact,Home Appliances,3.0,6999.0,20997.0,Pune
+ORD-20250620,2025-01-09,1080p HD Webcam,Electronics,1.0,2374.05,2374.05,Bengaluru
+ORD-20250572,2025-12-15,Bluetooth Portable Speaker,Electronics,2.0,2799.0,5598.0,New Delhi
+ORD-20250053,2025-03-06,USB-C Multiport Hub,Electronics,1.0,1993.95,1993.95,Kolkata
+ORD-20250264,2025-10-29,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Chennai
+ORD-20251114,2025-04-19,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Chennai
+ORD-20250444,2025-02-26,Extended Desk Mat XL,Office & Workspace,5.0,664.05,3320.25,Mumbai
+ORD-20251011,2025-04-27,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Pune
+ORD-20250783,2025-08-01,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,Mumbai
+ORD-20250838,2025-11-20,Mechanical Gaming Keyboard,Electronics,1.0,3134.05,3134.05,New Delhi
+ORD-20251112,2025-11-27,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250692,2025-10-10,Extended Desk Mat XL,Office & Workspace,1.0,733.95,733.95,Pune
+ORD-20250305,2025-05-11,LED Desk Lamp with Dimmer,Office & Workspace,3.0,1399.0,4197.0,Hyderabad
+ORD-20250342,2025-12-07,Bluetooth Portable Speaker,Electronics,3.0,2659.05,7977.15,Mumbai
+ORD-20250902,2025-06-24,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Mumbai
+ORD-20250314,2025-07-24,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,New Delhi
+ORD-20250150,2025-07-01,Bluetooth Portable Speaker,Electronics,2.0,2799.0,5598.0,Chennai
+ORD-20250125,2025-10-30,Electric Kettle 1.5L Steel,Home Appliances,2.0,1599.0,3198.0,Ahmedabad
+ORD-20251084,2025-07-11,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1139.05,1139.05,Mumbai
+ORD-20250575,2025-09-27,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Bengaluru
+ORD-20250698,2025-10-07,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,New Delhi
+ORD-20250665,2025-01-31,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Hyderabad
+ORD-20250051,2025-09-29,Bluetooth Portable Speaker,Electronics,1.0,2938.95,2938.95,Mumbai
+ORD-20250895,2025-12-29,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,0.0,
+ORD-20250727,2025-02-22,Smart Fitness Watch,Mobile & Accessories,1.0,4198.95,4198.95,New Delhi
+ORD-20250800,2025-01-21,Bluetooth Portable Speaker,Electronics,1.0,2659.05,2659.05,Bengaluru
+ORD-20250834,2025-04-22,1080p HD Webcam,Electronics,2.0,2374.05,4748.1,New Delhi
+ORD-20250354,2025-02-02,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Chennai
+ORD-20251174,2025-05-12,True Wireless Earbuds,Mobile & Accessories,1.0,2623.95,2623.95,Bengaluru
+ORD-20250143,2025-12-19,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,Pune
+ORD-20250471,2025-01-17,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,New Delhi
+ORD-20250654,2025-04-15,Adjustable Aluminum Laptop Stand,Office & Workspace,5.0,1424.05,7120.25,Bengaluru
+ORD-20250400,2025-10-05,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20250934,2025-06-20,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,Mumbai
+ORD-20251073,2025-09-01,Mechanical Gaming Keyboard,Electronics,3.0,3134.05,9402.15,Chennai
+ORD-20250321,2025-12-24,True Wireless Earbuds,Mobile & Accessories,3.0,2374.05,7122.15,Mumbai
+ORD-20250020,2025-09-19,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Ahmedabad
+ORD-20250685,2025-11-15,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Bengaluru
+ORD-20250036,2025-01-10,Electric Kettle 1.5L Steel,Home Appliances,4.0,1599.0,6396.0,Pune
+ORD-20250825,2025-12-18,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,Ahmedabad
+ORD-20250506,2025-03-30,Extended Desk Mat XL,Office & Workspace,3.0,733.95,2201.85,Hyderabad
+ORD-20250828,2025-01-04,LED Desk Lamp with Dimmer,Office & Workspace,3.0,1399.0,4197.0,Pune
+ORD-20251092,2025-08-06,Smart Fitness Watch,Mobile & Accessories,1.0,3799.05,3799.05,Bengaluru
+ORD-20250408,2025-10-26,Wireless Noise-Cancelling Headphones,Electronics,2.0,4723.95,9447.9,Pune
+ORD-20250818,2025-12-10,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20250867,2025-02-19,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Chennai
+ORD-20250538,2025-10-12,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,New Delhi
+ORD-20250759,2025-04-21,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,New Delhi
+ORD-20251090,2025-05-08,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,New Delhi
+ORD-20251041,2025-04-21,Ergonomic Wireless Mouse,Electronics,2.0,1234.05,,Bengaluru
+ORD-20250039,2025-12-30,Mechanical Gaming Keyboard,Electronics,3.0,3299.0,9897.0,Bengaluru
+ORD-20250176,2025-11-19,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,New Delhi
+ORD-20250246,2025-11-03,Fast Charging Power Bank 20000mAh,Mobile & Accessories,5.0,1999.0,9995.0,Bengaluru
+ORD-20250811,2025-12-06,65W GaN USB-C Charger,Mobile & Accessories,2.0,2199.0,4398.0,Chennai
+ORD-20251106,2025-12-29,Ergonomic Wireless Mouse,Electronics,5.0,1299.0,6495.0,Pune
+ORD-20251001,2025-04-16,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Bengaluru
+ORD-20250785,2025-04-26,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,Bengaluru
+ORD-20250324,2025-04-21,65W GaN USB-C Charger,Mobile & Accessories,5.0,2089.05,10445.25,Bengaluru
+ORD-20250490,2025-08-02,1080p HD Webcam,Electronics,2.0,2374.05,4748.1,New Delhi
+ORD-20250155,2025-04-03,Smart Fitness Watch,Mobile & Accessories,3.0,3999.0,11997.0,Bengaluru
+ORD-20250639,2025-04-19,65W GaN USB-C Charger,Mobile & Accessories,3.0,2089.05,6267.15,Hyderabad
+ORD-20250663,2025-12-25,65W GaN USB-C Charger,Mobile & Accessories,,2308.95,4617.9,Mumbai
+ORD-20250854,2025-08-10,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,1499.0,4497.0,Pune
+ORD-20250288,2025-12-26,Fast Charging Power Bank 20000mAh,Mobile & Accessories,5.0,1999.0,9995.0,Ahmedabad
+ORD-20250626,2025-03-09,Mechanical Gaming Keyboard,Electronics,2.0,3299.0,6598.0,Kolkata
+ORD-20251148,2025-12-29,True Wireless Earbuds,Mobile & Accessories,4.0,2499.0,9996.0,Mumbai
+ORD-20250686,2025-08-22,LED Desk Lamp with Dimmer,Office & Workspace,4.0,1329.05,5316.2,Chennai
+ORD-20251038,2025-11-10,65W GaN USB-C Charger,Mobile & Accessories,4.0,2089.05,8356.2,New Delhi
+ORD-20250908,2025-02-01,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Mumbai
+ORD-20250570,2025-09-27,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Mumbai
+ORD-20251165,2025-10-10,True Wireless Earbuds,Mobile & Accessories,1.0,2623.95,2623.95,Mumbai
+ORD-20250735,2025-06-26,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Pune
+ORD-20250793,2025-05-17,True Wireless Earbuds,Mobile & Accessories,1.0,2374.05,2374.05,Mumbai
+ORD-20250018,2025-02-22,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1999.0,1999.0,New Delhi
+ORD-20250128,2025-02-27,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Chennai
+ORD-20250323,2025-04-24,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1499.0,2998.0,Chennai
+ORD-20250256,2025-05-07,Mechanical Gaming Keyboard,Electronics,3.0,3134.05,9402.15,New Delhi
+ORD-20250981,2025-07-20,Ergonomic Wireless Mouse,Electronics,4.0,1299.0,5196.0,
+ORD-20251179,2025-12-27,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1999.0,7996.0,Bengaluru
+ORD-20250191,2025-08-23,27-Inch IPS Full HD Monitor,Electronics,1.0,,14999.0,Kolkata
+ORD-20250116,2025-08-14,65W GaN USB-C Charger,Mobile & Accessories,4.0,2308.95,9235.8,Mumbai
+ORD-20251195,2025-06-12,65W GaN USB-C Charger,Mobile & Accessories,5.0,2089.05,10445.25,Ahmedabad
+ORD-20250925,2025-04-20,Smart Fitness Watch,Mobile & Accessories,3.0,4198.95,12596.85,Bengaluru
+ORD-20250607,2025-10-12,27-Inch IPS Full HD Monitor,Electronics,1.0,14249.05,14249.05,Ahmedabad
+ORD-20250181,2025-07-15,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,,Kolkata
+ORD-20250302,2025-08-02,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Pune
+ORD-20250497,2025-08-31,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Pune
+ORD-20250349,24/04/2025,Wireless Noise-Cancelling Headphones,Electronics,4.0,4499.0,17996.0,Hyderabad
+ORD-20251123,2025-01-15,USB-C Multiport Hub,Electronics,3.0,1899.0,5697.0,Hyderabad
+ORD-20251024,2025-12-06,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,New Delhi
+ORD-20250745,2025-09-17,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,Pune
+ORD-20251103,2025-02-19,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1999.0,1999.0,Bengaluru
+ORD-20250994,2025-01-01,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Hyderabad
+ORD-20250518,2025-07-27,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Mumbai
+ORD-20250373,2025-08-24,Electric Kettle 1.5L Steel,Home Appliances,2.0,1678.95,3357.9,Hyderabad
+ORD-20250046,2025-12-16,65W GaN USB-C Charger,Mobile & Accessories,2.0,2089.05,4178.1,Bengaluru
+ORD-20250477,2025-11-03,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Bengaluru
+ORD-20250158,2025-06-23,USB-C Multiport Hub,Electronics,3.0,1993.95,5981.85,Hyderabad
+ORD-20251068,2025-10-11,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Mumbai
+ORD-20250172,2025-07-28,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1399.0,2798.0,New Delhi
+ORD-20250017,2025-09-13,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Bengaluru
+ORD-20250512,2025-10-31,27-Inch IPS Full HD Monitor,Electronics,1.0,14249.05,14249.05,Bengaluru
+ORD-20250049,2025-11-08,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Hyderabad
+ORD-20250192,2025-11-01,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,New Delhi
+ORD-20250547,2025-01-22,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Mumbai
+ORD-20250516,2025-09-08,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Kolkata
+ORD-20251030,2025-11-03,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,2098.95,8395.8,Mumbai
+ORD-20251194,2025-04-03,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Pune
+ORD-20250829,2025-06-01,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,New Delhi
+ORD-20251025,2025-09-17,Bluetooth Portable Speaker,Electronics,2.0,2799.0,5598.0,New Delhi
+ORD-20250481,2025-09-07,Magnetic Phone Stand,Mobile & Accessories,4.0,799.0,3196.0,Pune
+ORD-20251150,2025-02-01,Smart Wi-Fi LED Bulb Pack,Home Appliances,5.0,1139.05,5695.25,Ahmedabad
+ORD-20250284,2025-11-10,65W GaN USB-C Charger,Mobile & Accessories,4.0,2199.0,8796.0,Ahmedabad
+ORD-20251051,2025-07-21,27-Inch IPS Full HD Monitor,Electronics,1.0,14249.05,14249.05,Pune
+ORD-20250798,2025-02-13,Fast Charging Power Bank 20000mAh,Mobile & Accessories,5.0,1999.0,9995.0,Ahmedabad
+ORD-20250977,2025-03-29,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Chennai
+ORD-20250226,2025-08-08,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,Ahmedabad
+ORD-20250027,2025-03-10,65W GaN USB-C Charger,Mobile & Accessories,1.0,2308.95,2308.95,Hyderabad
+ORD-20250283,2025-11-04,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9973.95,9973.95,Bengaluru
+ORD-20251171,2025-12-27,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Bengaluru
+ORD-20250438,2025-03-08,65W GaN USB-C Charger,Mobile & Accessories,1.0,2308.95,2308.95,Kolkata
+ORD-20251189,2025-10-20,Mechanical Gaming Keyboard,Electronics,3.0,3299.0,9897.0,Bengaluru
+ORD-20250365,2025-12-29,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Pune
+ORD-20250230,2025-05-08,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1499.0,2998.0,Chennai
+ORD-20250038,2025-09-13,Mechanical Gaming Keyboard,Electronics,2.0,3299.0,6598.0,Mumbai
+ORD-20250670,2025-09-25,65W GaN USB-C Charger,Mobile & Accessories,3.0,2199.0,6597.0,Mumbai
+ORD-20250750,2025-10-07,LED Desk Lamp with Dimmer,Office & Workspace,1.0,,1399.0,Bengaluru
+ORD-20250866,2025-08-10,Magnetic Phone Stand,Mobile & Accessories,4.0,759.05,,Kolkata
+ORD-20250375,2025-05-30,Electric Kettle 1.5L Steel,Home Appliances,5.0,1599.0,7995.0,Kolkata
+ORD-20250470,2025-02-28,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9973.95,9973.95,Bengaluru
+ORD-20250883,2025-06-20,Magnetic Phone Stand,Mobile & Accessories,1.0,759.05,759.05,Mumbai
+ORD-20251046,2025-07-30,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Mumbai
+ORD-20250102,2025-11-08,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Bengaluru
+ORD-20250688,2025-08-31,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Hyderabad
+ORD-20250033,2025-02-18,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,New Delhi
+ORD-20250640,2025-06-08,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Kolkata
+ORD-20251093,2025-10-20,Mechanical Gaming Keyboard,Electronics,2.0,3134.05,6268.1,Bengaluru
+ORD-20250195,2025-04-27,Mechanical Gaming Keyboard,Electronics,3.0,3134.05,9402.15,Mumbai
+ORD-20250610,2025-12-06,Smart Fitness Watch,Mobile & Accessories,,3999.0,11997.0,Mumbai
+ORD-20251135,2025-09-18,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,New Delhi
+ORD-20250990,2025-11-02,Adjustable Aluminum Laptop Stand,Office & Workspace,3.0,,4497.0,Hyderabad
+ORD-20250504,2025-11-11,Ergonomic Wireless Mouse,Electronics,2.0,1234.05,2468.1,Bengaluru
+ORD-20250916,2025-03-10,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Bengaluru
+ORD-20251016,2025-04-12,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Hyderabad
+ORD-20250059,2025-11-04,Extended Desk Mat XL,Office & Workspace,1.0,664.05,,Chennai
+ORD-20251109,2025-12-21,Smart Fitness Watch,Mobile & Accessories,2.0,3999.0,7998.0,New Delhi
+ORD-20250801,2025-10-09,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,New Delhi
+ORD-20250580,2025-02-11,Ergonomic Wireless Mouse,Electronics,2.0,1363.95,2727.9,New Delhi
+ORD-20250161,2025-10-26,Extended Desk Mat XL,Office & Workspace,2.0,699.0,1398.0,Bengaluru
+ORD-20250681,2025-02-15,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,2098.95,8395.8,Chennai
+ORD-20250957,2025-05-21,Extended Desk Mat XL,Office & Workspace,2.0,733.95,1467.9,Ahmedabad
+ORD-20251152,2025-09-07,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Bengaluru
+ORD-20250163,2025-01-29,Electric Kettle 1.5L Steel,Home Appliances,2.0,1519.05,3038.1,Bengaluru
+ORD-20250822,2025-02-27,True Wireless Earbuds,Mobile & Accessories,4.0,2499.0,9996.0,New Delhi
+ORD-20250706,2025-07-22,Ergonomic Wireless Mouse,Electronics,4.0,1234.05,4936.2,New Delhi
+ORD-20251104,2025-12-20,Ergonomic Wireless Mouse,Electronics,1.0,1234.05,,New Delhi
+ORD-20250878,2025-12-16,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,New Delhi
+ORD-20250896,2025-09-12,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Ahmedabad
+ORD-20250914,2025-09-30,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,New Delhi
+ORD-20250381,2025-08-25,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9024.05,9024.05,Hyderabad
+ORD-20250153,2025-10-06,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,,Kolkata
+ORD-20251164,2025-11-08,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Mumbai
+ORD-20251036,2025-01-08,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,New Delhi
+ORD-20250510,2025-06-02,Ergonomic Wireless Mouse,Electronics,1.0,1363.95,1363.95,Mumbai
+ORD-20250112,2025-04-06,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,New Delhi
+ORD-20250227,2025-12-01,Mechanical Gaming Keyboard,Electronics,2.0,3299.0,6598.0,Ahmedabad
+ORD-20251167,2025-09-27,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20250852,2025-02-24,Fast Charging Power Bank 20000mAh,Mobile & Accessories,5.0,1899.05,9495.25,Mumbai
+ORD-20250104,2025-03-23,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Chennai
+ORD-20250422,2025-10-13,Electric Kettle 1.5L Steel,Home Appliances,1.0,1599.0,1599.0,Bengaluru
+ORD-20250420,2025-05-23,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Mumbai
+ORD-20250968,2025-11-27,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Bengaluru
+ORD-20250625,2025-03-29,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250587,2025-09-18,65W GaN USB-C Charger,Mobile & Accessories,4.0,2199.0,8796.0,Hyderabad
+ORD-20251082,2025-10-16,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Pune
+ORD-20250920,2025-12-27,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Mumbai
+ORD-20250673,06/05/2025,65W GaN USB-C Charger,Mobile & Accessories,2.0,2199.0,4398.0,Mumbai
+ORD-20250120,2025-05-06,Smart Fitness Watch,Mobile & Accessories,4.0,3999.0,15996.0,Hyderabad
+ORD-20250054,2025-03-05,Ergonomic Wireless Mouse,Electronics,1.0,1299.0,1299.0,Bengaluru
+ORD-20250152,2025-04-23,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1199.0,1199.0,New Delhi
+ORD-20250404,2025-08-09,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Mumbai
+ORD-20250821,2025-05-19,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Kolkata
+ORD-20250208,2025-09-13,1080p HD Webcam,Electronics,2.0,2499.0,,Bengaluru
+ORD-20251156,2025-01-22,65W GaN USB-C Charger,Mobile & Accessories,3.0,2199.0,6597.0,Bengaluru
+ORD-20250659,2025-06-19,65W GaN USB-C Charger,Mobile & Accessories,2.0,2199.0,4398.0,New Delhi
+ORD-20251118,2025-12-07,USB-C Multiport Hub,Electronics,2.0,1899.0,3798.0,Hyderabad
+ORD-20250233,2025-01-11,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Bengaluru
+ORD-20250009,2025-07-05,True Wireless Earbuds,Mobile & Accessories,1.0,2623.95,2623.95,Chennai
+ORD-20251015,2025-05-13,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Ahmedabad
+ORD-20251019,2025-06-01,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Ahmedabad
+ORD-20250160,2025-06-12,Ergonomic Wireless Mouse,Electronics,3.0,1234.05,3702.15,Hyderabad
+ORD-20250037,2025-11-07,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,2098.95,2098.95,Pune
+ORD-20250453,2025-10-17,Bluetooth Portable Speaker,Electronics,1.0,2938.95,2938.95,New Delhi
+ORD-20250254,2025-11-28,HEPA Air Purifier Compact,Home Appliances,1.0,6649.05,6649.05,New Delhi
+ORD-20250897,2025-07-28,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Chennai
+ORD-20251070,2025-02-20,Magnetic Phone Stand,Mobile & Accessories,3.0,799.0,2397.0,Bengaluru
+ORD-20250881,2025-11-24,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,New Delhi
+ORD-20251154,2025-06-29,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Pune
+ORD-20250624,2025-09-05,True Wireless Earbuds,Mobile & Accessories,1.0,2374.05,2374.05,Mumbai
+ORD-20250346,2025-01-15,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Mumbai
+ORD-20251085,2025-06-30,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Kolkata
+ORD-20250263,2025-06-04,65W GaN USB-C Charger,Mobile & Accessories,1.0,2308.95,2308.95,Bengaluru
+ORD-20250151,2025-04-07,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Hyderabad
+ORD-20250473,2025-11-29,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1899.05,7596.2,Hyderabad
+ORD-20250641,2025-10-10,Extended Desk Mat XL,Office & Workspace,2.0,733.95,1467.9,Kolkata
+ORD-20250045,2025-05-05,True Wireless Earbuds,Mobile & Accessories,5.0,2499.0,12495.0,Mumbai
+ORD-20251151,2025-01-24,Magnetic Phone Stand,Mobile & Accessories,3.0,799.0,2397.0,Bengaluru
+ORD-20250551,2025-04-02,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Chennai
+ORD-20250929,2025-04-04,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Mumbai
+ORD-20250489,2025-12-16,Ergonomic Wireless Mouse,Electronics,2.0,1234.05,2468.1,New Delhi
+ORD-20251102,2025-06-01,1080p HD Webcam,Electronics,3.0,2374.05,7122.15,Hyderabad
+ORD-20250147,2025-05-02,Mechanical Gaming Keyboard,Electronics,1.0,3134.05,3134.05,Bengaluru
+ORD-20250403,2025-01-17,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Mumbai
+ORD-20250955,2025-09-08,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Bengaluru
+ORD-20251146,2025-11-24,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Mumbai
+ORD-20250660,2025-12-12,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Bengaluru
+ORD-20250464,2025-05-09,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1424.05,2848.1,Kolkata
+ORD-20250187,2025-05-27,1080p HD Webcam,Electronics,,2499.0,7497.0,Pune
+ORD-20250609,2025-06-08,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1573.95,3147.9,Pune
+ORD-20250144,2025-03-06,Mechanical Gaming Keyboard,Electronics,2.0,3299.0,6598.0,Kolkata
+ORD-20250752,15/05/2025,USB-C Multiport Hub,Electronics,4.0,1899.0,7596.0,Bengaluru
+ORD-20250982,2025-08-11,Mechanical Gaming Keyboard,Electronics,2.0,3463.95,6927.9,Bengaluru
+ORD-20250198,2025-12-22,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Pune
+ORD-20250884,2025-10-30,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,New Delhi
+ORD-20250280,2025-03-23,Extended Desk Mat XL,Office & Workspace,2.0,699.0,1398.0,Mumbai
+ORD-20250294,2025-09-05,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Bengaluru
+ORD-20251110,2025-05-02,Smart Fitness Watch,Mobile & Accessories,2.0,4198.95,8397.9,New Delhi
+ORD-20250401,2025-11-02,Smart Wi-Fi LED Bulb Pack,Home Appliances,3.0,1199.0,3597.0,Bengaluru
+ORD-20250123,2025-08-30,HEPA Air Purifier Compact,Home Appliances,4.0,6999.0,27996.0,Mumbai
+ORD-20250203,2025-09-20,Fast Charging Power Bank 20000mAh,Mobile & Accessories,5.0,1999.0,9995.0,Mumbai
+ORD-20250836,2025-08-11,Electric Kettle 1.5L Steel,Home Appliances,3.0,1599.0,4797.0,Chennai
+ORD-20250247,2025-04-15,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,,Bengaluru
+ORD-20251161,2025-06-24,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1499.0,2998.0,New Delhi
+ORD-20250385,2025-07-18,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Mumbai
+ORD-20250855,2025-12-15,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,Bengaluru
+ORD-20250220,2025-06-09,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1499.0,5996.0,Bengaluru
+ORD-20250642,2025-06-03,Wireless Noise-Cancelling Headphones,Electronics,1.0,4274.05,4274.05,Bengaluru
+ORD-20250002,2025-12-23,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,New Delhi
+ORD-20250113,2025-02-08,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Hyderabad
+ORD-20250699,2025-09-30,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1329.05,2658.1,Bengaluru
+ORD-20250952,2025-08-15,Electric Kettle 1.5L Steel,Home Appliances,1.0,1599.0,1599.0,  kolkata 
+ORD-20251100,28/04/2025,USB-C Multiport Hub,Electronics,1.0,1993.95,1993.95,Mumbai
+ORD-20250442,2025-09-11,Bluetooth Portable Speaker,Electronics,1.0,2799.0,,Bengaluru
+ORD-20250664,2025-01-06,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Mumbai
+ORD-20251117,2025-10-17,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Hyderabad
+ORD-20250318,2025-12-14,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Bengaluru
+ORD-20250649,2025-11-29,Extended Desk Mat XL,Office & Workspace,1.0,699.0,699.0,Bengaluru
+ORD-20250710,2025-07-14,Electric Kettle 1.5L Steel,Home Appliances,1.0,1599.0,1599.0,Chennai
+ORD-20250973,2025-08-04,USB-C Multiport Hub,Electronics,3.0,1993.95,5981.85,Hyderabad
+ORD-20250628,2025-10-18,Wireless Noise-Cancelling Headphones,Electronics,2.0,4723.95,9447.9,Mumbai
+ORD-20250633,2025-12-04,Mechanical Gaming Keyboard,Electronics,2.0,3463.95,6927.9,
+ORD-20251193,2025-01-03,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Hyderabad
+ORD-20251128,2025-09-16,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,New Delhi
+ORD-20250796,2025-04-28,Mechanical Gaming Keyboard,Electronics,1.0,3134.05,3134.05,Hyderabad
+ORD-20250646,2025-11-30,Ergonomic Wireless Mouse,Electronics,2.0,,2598.0,New Delhi
+ORD-20251013,2025-03-23,USB-C Multiport Hub,Electronics,1.0,1804.05,1804.05,Kolkata
+ORD-20250557,2025-02-23,Smart Fitness Watch,Mobile & Accessories,1.0,3799.05,3799.05,Bengaluru
+ORD-20250682,2025-11-13,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Bengaluru
+ORD-20250578,2025-04-13,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1139.05,1139.05,Bengaluru
+ORD-20250525,2025-11-28,Ergonomic Wireless Mouse,Electronics,5.0,1363.95,6819.75,New Delhi
+ORD-20251060,2025-08-09,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Bengaluru
+ORD-20250541,2025-10-21,1080p HD Webcam,Electronics,3.0,2499.0,7497.0,Hyderabad
+ORD-20250749,2025-04-14,LED Desk Lamp with Dimmer,Office & Workspace,2.0,1329.05,2658.1,Bengaluru
+ORD-20250424,2025-12-19,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Mumbai
+ORD-20250485,2025-02-03,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1424.05,1424.05,Kolkata
+ORD-20250096,2025-05-20,Smart Fitness Watch,Mobile & Accessories,2.0,3999.0,7998.0,Mumbai
+ORD-20251021,2025-08-26,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,Chennai
+ORD-20250564,2025-08-17,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Kolkata
+ORD-20250743,2025-11-06,Electric Kettle 1.5L Steel,Home Appliances,3.0,1599.0,4797.0,Chennai
+ORD-20250864,2025-09-14,Adjustable Aluminum Laptop Stand,Office & Workspace,4.0,1573.95,6295.8,Mumbai
+ORD-20250892,2025-05-22,65W GaN USB-C Charger,Mobile & Accessories,1.0,2089.05,2089.05,Chennai
+ORD-20251039,2025-09-07,Mechanical Gaming Keyboard,Electronics,2.0,3299.0,6598.0,Chennai
+ORD-20250207,2025-08-05,Fast Charging Power Bank 20000mAh,Mobile & Accessories,4.0,1999.0,7996.0,Mumbai
+ORD-20250393,2025-09-15,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Pune
+ORD-20250795,2025-12-18,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Bengaluru
+ORD-20250871,2025-03-31,True Wireless Earbuds,Mobile & Accessories,1.0,2374.05,2374.05,Chennai
+ORD-20250398,04/12/2025,True Wireless Earbuds,Mobile & Accessories,5.0,2499.0,12495.0,Bengaluru
+ORD-20250767,2025-07-14,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Mumbai
+ORD-20251121,2025-08-13,Extended Desk Mat XL,Office & Workspace,4.0,664.05,2656.2,New Delhi
+ORD-20251029,2025-09-02,USB-C Multiport Hub,Electronics,4.0,1899.0,7596.0,Mumbai
+ORD-20250643,2025-06-06,Adjustable Aluminum Laptop Stand,Office & Workspace,2.0,1499.0,2998.0,Bengaluru
+ORD-20250613,2025-09-25,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Mumbai
+ORD-20250961,2025-07-05,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Pune
+ORD-20250726,2025-08-25,True Wireless Earbuds,Mobile & Accessories,2.0,2623.95,5247.9,Bengaluru
+ORD-20250684,2025-04-14,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Chennai
+ORD-20250099,2025-10-17,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,  pune 
+ORD-20250805,2025-04-30,USB-C Multiport Hub,Electronics,4.0,1804.05,7216.2,Pune
+ORD-20250407,2025-01-20,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250503,2025-07-22,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Mumbai
+ORD-20251072,2025-12-20,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Pune
+ORD-20251057,2025-12-11,Electric Kettle 1.5L Steel,Home Appliances,2.0,1599.0,3198.0,Bengaluru
+ORD-20250930,2025-12-22,Ergonomic Wireless Mouse,Electronics,1.0,1363.95,1363.95,
+ORD-20250780,2025-09-23,1080p HD Webcam,Electronics,1.0,2499.0,2499.0,Bengaluru
+ORD-20250201,2025-01-13,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Hyderabad
+ORD-20250135,2025-03-04,Electric Kettle 1.5L Steel,Home Appliances,3.0,1599.0,4797.0,Hyderabad
+ORD-20251052,2025-11-30,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Bengaluru
+ORD-20250041,2025-10-10,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,2098.95,2098.95,Bengaluru
+ORD-20251018,2025-06-16,Bluetooth Portable Speaker,Electronics,4.0,2799.0,11196.0,  mumbai 
+ORD-20250231,2025-03-18,Mechanical Gaming Keyboard,Electronics,1.0,3463.95,3463.95,New Delhi
+ORD-20250379,2025-04-04,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,Mumbai
+ORD-20250289,2025-04-17,Ergonomic Wireless Mouse,Electronics,1.0,1234.05,1234.05,Bengaluru
+ORD-20250419,2025-06-04,65W GaN USB-C Charger,Mobile & Accessories,1.0,2308.95,2308.95,Kolkata
+ORD-20250392,2025-12-06,Wireless Noise-Cancelling Headphones,Electronics,3.0,4499.0,13497.0,Hyderabad
+ORD-20250593,2025-11-20,Mechanical Gaming Keyboard,Electronics,2.0,3463.95,6927.9,Mumbai
+ORD-20251087,2025-06-01,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Pune
+ORD-20250648,2025-03-14,USB-C Multiport Hub,Electronics,2.0,1993.95,3987.9,Mumbai
+ORD-20250521,2025-06-26,Bluetooth Portable Speaker,Electronics,2.0,2799.0,5598.0,Bengaluru
+ORD-20250065,2025-12-27,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Chennai
+ORD-20250015,2025-04-09,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Bengaluru
+ORD-20251065,2025-02-23,LED Desk Lamp with Dimmer,Office & Workspace,1.0,1399.0,1399.0,Bengaluru
+ORD-20250493,2025-11-17,Mechanical Gaming Keyboard,Electronics,2.0,3299.0,6598.0,Mumbai
+ORD-20250380,2025-03-08,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Bengaluru
+ORD-20250188,2025-04-19,Mechanical Gaming Keyboard,Electronics,3.0,3463.95,10391.85,Bengaluru
+ORD-20250764,2025-06-30,USB-C Multiport Hub,Electronics,3.0,1899.0,5697.0,Chennai
+ORD-20250217,2025-04-13,Extended Desk Mat XL,Office & Workspace,4.0,733.95,2935.8,Ahmedabad
+ORD-20250792,2025-09-07,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1258.95,1258.95,Mumbai
+ORD-20251077,2025-04-25,Adjustable Aluminum Laptop Stand,Office & Workspace,1.0,1499.0,1499.0,Mumbai
+ORD-20250879,2025-04-04,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1999.0,5997.0,Mumbai
+ORD-20250338,2025-04-10,Fast Charging Power Bank 20000mAh,Mobile & Accessories,2.0,1999.0,3998.0,Mumbai
+ORD-20250720,2025-12-18,LED Desk Lamp with Dimmer,Office & Workspace,5.0,1468.95,7344.75,New Delhi
+ORD-20250296,2025-08-30,Electric Kettle 1.5L Steel,Home Appliances,2.0,1599.0,3198.0,New Delhi
+ORD-20251017,,Bluetooth Portable Speaker,Electronics,1.0,2799.0,2799.0,Kolkata
+ORD-20250456,2025-01-04,Ergonomic Wireless Mouse,Electronics,4.0,1299.0,5196.0,Hyderabad
+ORD-20250816,2025-06-14,65W GaN USB-C Charger,Mobile & Accessories,1.0,2199.0,2199.0,New Delhi
+ORD-20250270,2025-09-28,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Bengaluru
+ORD-20250996,2025-06-02,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Kolkata
+ORD-20250202,2025-06-05,USB-C Multiport Hub,Electronics,3.0,1993.95,5981.85,New Delhi
+ORD-20250162,2025-03-21,Ergonomic Wireless Mouse,Electronics,2.0,1299.0,2598.0,Ahmedabad
+ORD-20250730,2025-10-09,1080p HD Webcam,Electronics,1.0,2499.0,2499.0,Chennai
+ORD-20250402,2025-11-21,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,Hyderabad
+ORD-20250703,2025-12-19,Electric Kettle 1.5L Steel,Home Appliances,5.0,1599.0,7995.0,Kolkata
+ORD-20251130,2025-04-24,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Bengaluru
+ORD-20250566,2025-10-02,Ergonomic Wireless Mouse,Electronics,3.0,1299.0,3897.0,Pune
+ORD-20251022,2025-07-27,USB-C Multiport Hub,Electronics,2.0,1804.05,3608.1,Chennai
+ORD-20251026,2025-01-20,Ergonomic Wireless Mouse,Electronics,4.0,1299.0,5196.0,Ahmedabad
+ORD-20251105,2025-07-09,Bluetooth Portable Speaker,Electronics,2.0,2799.0,5598.0,Mumbai
+ORD-20250206,2025-05-12,Portable SSD 1TB,Electronics,1.0,7873.95,7873.95,Mumbai
+ORD-20250035,2025-05-20,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Bengaluru
+ORD-20250776,07/06/2025,Smart Wi-Fi LED Bulb Pack,Home Appliances,1.0,1139.05,1139.05,Mumbai
+ORD-20250509,2025-08-01,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20251121,2025-08-13,Extended Desk Mat XL,Office & Workspace,4.0,664.05,2656.2,New Delhi
+ORD-20250092,2025-03-12,Bluetooth Portable Speaker,Electronics,2.0,2938.95,5877.9,Hyderabad
+ORD-20250898,2025-05-11,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,New Delhi
+ORD-20250565,2025-05-21,Wireless Noise-Cancelling Headphones,Electronics,4.0,4499.0,17996.0,Ahmedabad
+ORD-20250777,2025-10-17,True Wireless Earbuds,Mobile & Accessories,2.0,2623.95,5247.9,Ahmedabad
+ORD-20250242,2025-01-29,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1999.0,1999.0,Mumbai
+ORD-20250014,2025-08-03,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,New Delhi
+ORD-20250316,,Ergonomic Mesh Office Chair,Office & Workspace,2.0,9499.0,18998.0,Chennai
+ORD-20250601,2025-11-20,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Bengaluru
+ORD-20250388,2025-02-25,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Bengaluru
+ORD-20250167,2025-09-06,1080p HD Webcam,Electronics,3.0,2499.0,7497.0,Pune
+ORD-20250841,2025-04-03,Mechanical Gaming Keyboard,Electronics,2.0,3463.95,6927.9,Pune
+ORD-20250021,2025-12-16,27-Inch IPS Full HD Monitor,Electronics,2.0,14999.0,29998.0,Pune
+ORD-20250647,2025-07-08,Fast Charging Power Bank 20000mAh,Mobile & Accessories,1.0,1899.05,1899.05,Bengaluru
+ORD-20251155,2025-11-05,27-Inch IPS Full HD Monitor,Electronics,1.0,15748.95,15748.95,Mumbai
+ORD-20250832,2025-01-13,Wireless Noise-Cancelling Headphones,Electronics,1.0,4723.95,4723.95,Bengaluru
+ORD-20250563,2025-01-07,True Wireless Earbuds,Mobile & Accessories,1.0,2623.95,2623.95,Bengaluru
+ORD-20251192,2025-09-25,Wireless Noise-Cancelling Headphones,Electronics,2.0,4499.0,8998.0,
+ORD-20250687,2025-08-06,Electric Kettle 1.5L Steel,Home Appliances,1.0,1599.0,1599.0,Bengaluru
+ORD-20250958,2025-11-05,Magnetic Phone Stand,Mobile & Accessories,1.0,799.0,799.0,Hyderabad
+ORD-20250190,2025-04-27,LED Desk Lamp with Dimmer,Office & Workspace,4.0,1399.0,5596.0,Mumbai
+ORD-20250976,2025-08-25,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Mumbai
+ORD-20250700,2025-11-07,Magnetic Phone Stand,Mobile & Accessories,2.0,799.0,1598.0,Chennai
+ORD-20250511,2025-08-08,Smart Fitness Watch,Mobile & Accessories,4.0,3999.0,15996.0,Mumbai
+ORD-20251083,2025-05-04,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,Pune
+ORD-20250475,2025-07-14,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Mumbai
+ORD-20250857,2025-01-31,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Chennai
+ORD-20250748,2025-12-07,True Wireless Earbuds,Mobile & Accessories,3.0,2499.0,7497.0,New Delhi
+ORD-20250253,2025-01-07,Portable SSD 1TB,Electronics,1.0,7499.0,7499.0,New Delhi
+ORD-20250022,2025-10-25,USB-C Multiport Hub,Electronics,1.0,1899.0,1899.0,Kolkata
+ORD-20250460,2025-01-03,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Pune
+ORD-20251185,2025-07-22,Magnetic Phone Stand,Mobile & Accessories,1.0,759.05,759.05,New Delhi
+ORD-20250277,2025-07-12,65W GaN USB-C Charger,Mobile & Accessories,5.0,2089.05,10445.25,Kolkata
+ORD-20250956,2025-02-14,Wireless Noise-Cancelling Headphones,Electronics,1.0,4499.0,4499.0,Hyderabad
+ORD-20250386,2025-01-04,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,New Delhi
+ORD-20250806,2025-12-14,True Wireless Earbuds,Mobile & Accessories,2.0,2499.0,4998.0,Kolkata
+ORD-20250344,2025-10-07,Smart Fitness Watch,Mobile & Accessories,2.0,3999.0,7998.0,Chennai
+ORD-20250770,2025-08-12,True Wireless Earbuds,Mobile & Accessories,1.0,2499.0,2499.0,Mumbai
+ORD-20250131,2025-06-21,True Wireless Earbuds,Mobile & Accessories,1.0,2623.95,2623.95,Chennai
+ORD-20250872,2025-10-27,USB-C Multiport Hub,Electronics,2.0,1993.95,3987.9,Pune
+ORD-20251124,2025-04-05,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,Bengaluru
+ORD-20250088,2025-04-04,Fast Charging Power Bank 20000mAh,Mobile & Accessories,3.0,1899.05,5697.15,Hyderabad
+ORD-20250331,2025-04-19,27-Inch IPS Full HD Monitor,Electronics,1.0,14999.0,14999.0,Kolkata
+ORD-20250467,2025-08-05,Ergonomic Mesh Office Chair,Office & Workspace,1.0,9499.0,9499.0,New Delhi
+ORD-20250122,2025-10-15,Mechanical Gaming Keyboard,Electronics,2.0,3463.95,6927.9,New Delhi
+ORD-20251045,2025-02-10,Mechanical Gaming Keyboard,Electronics,1.0,3299.0,3299.0,New Delhi
+ORD-20251096,2025-03-29,Bluetooth Portable Speaker,Electronics,2.0,2799.0,5598.0,Ahmedabad
+ORD-20251131,2025-11-04,Smart Fitness Watch,Mobile & Accessories,1.0,3999.0,3999.0,Mumbai
+ORD-20250861,2025-07-08,Electric Kettle 1.5L Steel,Home Appliances,2.0,1599.0,3198.0,Bengaluru
+ORD-20251127,2025-07-23,Bluetooth Portable Speaker,Electronics,1.0,2659.05,2659.05,Bengaluru
