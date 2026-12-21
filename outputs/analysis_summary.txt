@@ -1,0 +1,41 @@
+====================================================================
+SALES DATA ANALYSIS - EXECUTIVE SUMMARY & INSIGHTS
+(Note: Computed from simulated sample retail dataset)
+====================================================================
+
+1. OVERALL KEY PERFORMANCE INDICATORS (KPIs)
+   - Total Revenue       : INR 6,553,899.60
+   - Total Orders        : 1,195
+   - Total Units Sold    : 2,333
+   - Average Order Value : INR 5,484.43
+   - Active Products     : 20
+   - Cities Covered      : 8
+
+2. MONTHLY SALES TRENDS
+   - Peak Month          : Dec 2025 (INR 758,398.90, 128 orders)
+   - Lowest Month        : Jan 2025 (INR 427,638.55, 81 orders)
+
+3. TOP 5 PRODUCTS BY REVENUE (Out of Top 10 Exported)
+   1. 27-Inch IPS Full HD Monitor (Electronics) - INR 756,699.55 | 50 units
+   2. Wireless Noise-Cancelling Headphones (Electronics) - INR 700,269.35 | 156 units
+   3. True Wireless Earbuds (Mobile & Accessories) - INR 542,532.90 | 217 units
+   4. Smart Fitness Watch (Mobile & Accessories) - INR 496,475.85 | 124 units
+   5. Portable SSD 1TB (Electronics) - INR 481,810.75 | 64 units
+
+4. CITY-WISE PERFORMANCE
+   - Bengaluru   : INR 1,414,792.35 (21.59%) | 270 orders |  514 units
+   - Mumbai      : INR 1,361,843.05 (20.78%) | 232 orders |  472 units
+   - New Delhi   : INR 1,108,611.75 (16.92%) | 210 orders |  393 units
+   - Hyderabad   : INR  893,137.85 (13.63%) | 152 orders |  282 units
+   - Pune        : INR  595,765.95 ( 9.09%) | 105 orders |  214 units
+   - Chennai     : INR  440,010.20 ( 6.71%) |  92 orders |  180 units
+   - Kolkata     : INR  348,732.85 ( 5.32%) |  72 orders |  129 units
+   - Ahmedabad   : INR  326,228.45 ( 4.98%) |  50 orders |  121 units
+   - Unknown     : INR   64,777.15 ( 0.99%) |  12 orders |   28 units
+
+5. CATEGORY-WISE REVENUE BREAKDOWN
+   - Electronics           : INR 3,435,742.50 (52.42%) |  958 units
+   - Mobile & Accessories  : INR 1,877,923.35 (28.65%) |  788 units
+   - Office & Workspace    : INR  887,376.15 (13.54%) |  444 units
+   - Home Appliances       : INR  352,857.60 ( 5.38%) |  143 units
+====================================================================

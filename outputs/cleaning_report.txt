@@ -1,0 +1,36 @@
+============================================================
+DATA CLEANING REPORT - SALES DATA ANALYSIS
+============================================================
+Raw Dataset Rows             : 1,222
+Exact Duplicate Rows Found   : 22
+Total Duplicates Removed     : 22
+Rows Dropped (Missing Keys)  : 5
+Missing Cities Filled        : 12
+Unit Prices Imputed          : 10
+Quantities Imputed/Recovered : 14
+Total Sales Recalculated     : 29
+Final Cleaned Dataset Rows   : 1,195
+Cleaned Total Revenue (INR)  : 6,553,899.60
+
+Missing Values Before Cleaning:
+  - Order ID       : 0
+  - Order Date     : 5
+  - Product Name   : 0
+  - Category       : 0
+  - Quantity       : 15
+  - Unit Price     : 10
+  - Total Sales    : 20
+  - City           : 12
+
+Missing Values After Cleaning:
+  - Order ID       : 0
+  - Order Date     : 0
+  - Product Name   : 0
+  - Category       : 0
+  - Quantity       : 0
+  - Unit Price     : 0
+  - Total Sales    : 0
+  - City           : 0
+  - Order Month    : 0
+  - Month Name     : 0
+============================================================
